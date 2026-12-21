@@ -1,46 +1,1078 @@
 {
-  "updated": "2026-12-20T23:59:37.926Z",
+  "updated": "2026-12-21T04:06:56.881Z",
   "count": 120,
   "isSeed": false,
   "stories": [
     {
-      "id": "neqy9f",
-      "title": "Students narrowly escape university fire in Hama, Syria",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797810382000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797810023.jpg?resize=1920%2C1080&quality=80",
-      "cat": "world",
+      "id": "1528ibs",
+      "title": "Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92",
+      "url": "https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/",
+      "src": "The Hollywood Reporter",
+      "dom": "hollywoodreporter.com",
+      "ts": 1797825857000,
+      "img": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Frankie-Valli-Obit-Template-Headshot-Getty-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+      "cat": "entertainment",
       "bullets": [],
-      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-      "fullText": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria."
+      "summary": "The singer had hits with \"Sherry,\" \"Big Girls Don&#039;t Cry,\" \"Walk Like a Man,\" \"Rag Doll\" and \"Grease Is the Word,\" and he and his group&#039;s origin story, &#039;Jersey Boys,&#039; was a Broadway sensation.",
+      "fullText": "The singer had hits with \"Sherry,\" \"Big Girls Don&#039;t Cry,\" \"Walk Like a Man,\" \"Rag Doll\" and \"Grease Is the Word,\" and he and his group&#039;s origin story, &#039;Jersey Boys,&#039; was a Broadway sensation."
     },
     {
-      "id": "7yec62",
-      "title": "CLAT UG 2027: Plea in HC challenges answer key, seeks result revision",
-      "url": "https://indianexpress.com/article/legal-news/clat-ug-2027-plea-in-hc-challenges-answer-key-seeks-result-revision-11014258/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797810317000,
-      "img": "https://images.indianexpress.com/2026/12/CLAT-2027-plea-Delhi-High-Court_20261220234440.jpg",
+      "id": "19cj2d",
+      "title": "The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
+      "url": "https://www.bbc.co.uk/news/articles/c699904zmj8vo?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797825719000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e57/live/1049a050-fcca-11f1-9cd0-99378929f861.jpg",
       "cat": "top",
       "bullets": [],
-      "summary": "Petitioner alleges several incorrect answers, requests court to list matter on Monday/Tuesday",
-      "fullText": "Petitioner alleges several incorrect answers, requests court to list matter on Monday/Tuesday"
+      "summary": "Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.",
+      "fullText": "Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers."
     },
     {
-      "id": "ltj4qi",
-      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797809535000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797809501.jpg?resize=1920%2C1080&quality=80",
+      "id": "v9d9bl",
+      "title": "Best places to visit in 2027: Machu Picchu leads; Tokyo, Scottish Highlands round out top 3",
+      "url": "https://indianexpress.com/article/trending/trending-globally/best-places-to-visit-in-2027-machu-picchu-leads-tokyo-scottish-highlands-round-out-top-3-11014152/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797825626000,
+      "img": "https://images.indianexpress.com/2026/12/Machu-picchu-is-officially-the-best-place-to-visit-in-2027-according-to-U.S.-News.-unsplash.png",
+      "cat": "top",
+      "bullets": [
+        "See the 30 best places to visit, from Machu Picchu to Tokyo, with best Holiday Destinations for individuals, families."
+      ],
+      "summary": "Best Holiday Destinations in the World in 2027: Planning a 2027 trip from India? See the 30 best places to visit, from Machu Picchu to Tokyo, with best Holiday Destinations for individuals, families.",
+      "fullText": "Best Holiday Destinations in the World in 2027: Planning a 2027 trip from India? See the 30 best places to visit, from Machu Picchu to Tokyo, with best Holiday Destinations for individuals, families."
+    },
+    {
+      "id": "in8gsx",
+      "title": "45-year-old man records BP of 150/110 repeatedly: Cardiologist explains what the reading means",
+      "url": "https://indianexpress.com/article/lifestyle/health/45-year-old-man-records-bp-of-150-110-repeatedly-cardiologist-explains-what-the-reading-means-11003044/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797825607000,
+      "img": "https://images.indianexpress.com/2026/12/blood-pressure-feature-5_20261203064145_20261208115050_20261211110432_20261216093528.jpg",
+      "cat": "top",
+      "bullets": [
+        "A cardiologist explains the risks, possible causes, treatment and when to seek medical help."
+      ],
+      "summary": "Is a blood pressure reading of 150/110 dangerous at 45? A cardiologist explains the risks, possible causes, treatment and when to seek medical help.",
+      "fullText": "Is a blood pressure reading of 150/110 dangerous at 45? A cardiologist explains the risks, possible causes, treatment and when to seek medical help."
+    },
+    {
+      "id": "19l5hmg",
+      "title": "Parliament Winter Session LIVE: Opposition demands discussion on tribal rights, SIR",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797825325000,
+      "img": "https://th-i.thgim.com/public/incoming/4d5e9l/article71839972.ece/alternates/LANDSCAPE_1200/20261220054L.jpg",
+      "cat": "india",
+      "bullets": [],
+      "summary": "Government says Opposition raised over 50 issues during an all-party meeting but it would be impossible to accommodate all of them as the session was short and the government had also listed legislative business",
+      "fullText": "Government says Opposition raised over 50 issues during an all-party meeting but it would be impossible to accommodate all of them as the session was short and the government had also listed legislative business"
+    },
+    {
+      "id": "s52xrq",
+      "title": "'Dunesday' movie battle sets Hollywood record",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+      "src": "Reuters",
+      "dom": "news.google.com",
+      "ts": 1797825285000,
+      "img": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=720&h=1280&q=70",
       "cat": "world",
       "bullets": [],
-      "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-      "fullText": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut."
+      "summary": "Breaking world coverage reported by Reuters. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "pen3ht",
+      "title": "Trial and error",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797825179000,
+      "img": "https://th-i.thgim.com/public/incoming/g5anck/article71837811.ece/alternates/LANDSCAPE_1200/02_Vishal_Singh.jpg",
+      "cat": "india",
+      "bullets": [
+        "Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated.",
+        "His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA and the State’s obligation to protect prisoners’ lives and dignity, reports Mayank Kumar"
+      ],
+      "summary": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated. His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA and the State’s obligation to protect prisoners’ lives and dignity, reports Mayank…",
+      "fullText": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated. His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA and the State’s obligation to protect prisoners’ lives and dignity, reports Mayank Kumar"
+    },
+    {
+      "id": "1pnynp7",
+      "title": "Six Air India Express flights cancelled at Srinagar airport due to weather",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/six-air-india-express-flights-cancelled-at-srinagar-airport-due-to-weather/article71840025.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797825166000,
+      "img": "https://th-i.thgim.com/public/incoming/sj1n0t/article71840029.ece/alternates/LANDSCAPE_1200/PTI12_17_2026_000223B.jpg",
+      "cat": "india",
+      "bullets": [],
+      "summary": "The airport authorities advised the passengers to check their flight status and contact Air India Express for rebooking or further assistance before commencing their journey to the airport",
+      "fullText": "The airport authorities advised the passengers to check their flight status and contact Air India Express for rebooking or further assistance before commencing their journey to the airport"
+    },
+    {
+      "id": "gbv74f",
+      "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/google-ai-power-shift-sergey-brin-sundar-pichai-report-11014088/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797825086000,
+      "img": "https://images.indianexpress.com/2026/01/Tech-featured-image45.jpg",
+      "cat": "top",
+      "bullets": [],
+      "summary": "A new report suggests that Sergey Brin’s influence over Google’s AI strategy has substantially grown in the past few months, sidelining key figures and prompting high-profile exits.",
+      "fullText": "A new report suggests that Sergey Brin’s influence over Google’s AI strategy has substantially grown in the past few months, sidelining key figures and prompting high-profile exits."
+    },
+    {
+      "id": "izb2ij",
+      "title": "'Kaha hai gaadi?': Mohsin Naqvi avoids reporter's question after India U-19 women's team trophy snub",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTnE4NlRyWTRRTk1pWHlvU01JV09KUG9RWHB1S3lxbVlXbUgyWnJDTE5NQVRSblctaTg0MzlQMWI0T21oNHRrbDhzWUJkTUNNZmRyd2ZySmJ4TXptUmFtTlQ4YU1UWG1RenRqNDlLNkxXSElfMGJuTUU3TkdQRXREbHRQeUVQSTlUdnNpT293Z183cXgwM2xJRFphQ2RqT0JOOF9sVEtGTWgxb1hDWmJiLWRxLW42dVlTR0N0blg0MTNIdHRvS3dFakhZVG1HRmdXR2picThwSU9UNWFLMFVkLS1mMUxtb1R6bEJwZ3FMWFhjQldSNE5JS2pmVjhwb2pUUHJxVWQyQdIBjAJBVV95cUxNNWdFdWFvM1h5cjJ3djBRRTg3Ym4weV9BM05QbHFnQW9wRFQtb2lZRkpkYk42X3hsS2NmaFVkZXBUSEw2YWZjcGoxeXgxMVFMZ1h2TkVvVGdiUGFnRF9PWmVUaUVkQm9NeGNsRENabFRwWkFxLTVyMzBwREZSYlZpaDJpY1prbTlNdUt0TVUxSWJPZnh0b1p6M3k2WDBrRU0tRFJ3MVpnckhNSGtXM0hSS21fbFNEX054WlBncUZrMkVTWnQ5TDNpY3Bqa25SNHktY0VLT0ZGMGtyeG5LMGswbWotNFBDZVJZZzZyWVdKeV9ZZW9LWXloWkltdEZqZGppNHNfTC1qZTROenoz?oc=5",
+      "src": "The Times of India",
+      "dom": "news.google.com",
+      "ts": 1797824940000,
+      "img": "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "india",
+      "bullets": [],
+      "summary": "Breaking India coverage reported by The Times of India. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "eue5t3",
+      "title": "Kohli the chasing beast",
+      "url": "https://www.thehindu.com/sport/cricket/kohli-the-chasing-beast/article71838808.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797824620000,
+      "img": "https://th-i.thgim.com/public/incoming/a3uesf/article71838956.ece/alternates/LANDSCAPE_1200/VIS_0537.JPG",
+      "cat": "sports",
+      "bullets": [],
+      "summary": "His ODI batting has reached a higher plane and that is expressing itself in a series of exceptional performances which speak about his versatility, his understanding of game situations and the admirable quality of not always wanting to be the alpha",
+      "fullText": "His ODI batting has reached a higher plane and that is expressing itself in a series of exceptional performances which speak about his versatility, his understanding of game situations and the admirable quality of not always wanting to be the alpha"
+    },
+    {
+      "id": "1d4jgtl",
+      "title": "West Bengal coal mine blast: One more body recovered, death toll remains 42",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-chinakuri-mine-tragedy/article71840003.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797824581000,
+      "img": "https://th-i.thgim.com/public/incoming/p2pan0/article71840006.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiGFUGV9V8F.3.jpg.jpg",
+      "cat": "india",
+      "bullets": [],
+      "summary": "The total number of bodies recovered is 36, while search and recovery operations continue with the active support of the Army and NDRF",
+      "fullText": "The total number of bodies recovered is 36, while search and recovery operations continue with the active support of the Army and NDRF"
+    },
+    {
+      "id": "17jr8ms",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "src": "Al Jazeera",
+      "dom": "aljazeera.com",
+      "ts": 1797824490000,
+      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b289625ba-1797821989.jpg?resize=1920%2C1440",
+      "cat": "world",
+      "bullets": [],
+      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+      "fullText": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders."
+    },
+    {
+      "id": "19896a",
+      "title": "Ex-Pakistan captain slams PCB, PSL for big money splurge on overseas stars",
+      "url": "https://indianexpress.com/article/sports/cricket/mohammed-hafeez-slams-pcb-psl-overseas-pakistan-stars-pay-disparity-1947-mindset-11014427/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797824267000,
+      "img": "https://images.indianexpress.com/2026/12/psl-signings.jpg",
+      "cat": "top",
+      "bullets": [],
+      "summary": "Hafeez also questioned the PCB for allowing the franchises to sign overseas players directly outside the auction process with no salary cap, triggering a pay disparity.",
+      "fullText": "Hafeez also questioned the PCB for allowing the franchises to sign overseas players directly outside the auction process with no salary cap, triggering a pay disparity."
+    },
+    {
+      "id": "i53gfx",
+      "title": "How clicking on &#8216;wedding invites&#8217; bled bank accounts in Gujarat",
+      "url": "https://indianexpress.com/article/cities/ahmedabad/wedding-invite-apk-scam-rajkot-cyber-police-gold-laundering-apk-malware-11014441/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797824222000,
+      "img": "https://images.indianexpress.com/2026/12/pune-13.jpg",
+      "cat": "top",
+      "bullets": [
+        "Common thread: malicious malware masquerading as a wedding invitation."
+      ],
+      "summary": "Money stolen from a hacked phone in Vadodara used to buy gold in Kolkata; Rajasthan man’s bank account cleaned out at a petrol pump in Telangana. Common thread: malicious malware masquerading as a wedding invitation. Brendan Dabhi reports.",
+      "fullText": "Money stolen from a hacked phone in Vadodara used to buy gold in Kolkata; Rajasthan man’s bank account cleaned out at a petrol pump in Telangana. Common thread: malicious malware masquerading as a wedding invitation. Brendan Dabhi reports."
+    },
+    {
+      "id": "1uut2nm",
+      "title": "How did China get Nvidia’s advanced chips? US senators intensify scrutiny of Lutnick over export control lapses",
+      "url": "https://www.livemint.com/news/us-news/how-did-china-get-nvidia-s-advanced-chips-us-senators-intensify-scrutiny-of-lutnick-over-export-control-lapses-11797823642557.html",
+      "src": "Mint",
+      "dom": "livemint.com",
+      "ts": 1797824183000,
+      "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Howard_lutnick_Jim_Banks_1797823943066_W6B8_1797823943199_hOoG_9e0b4ea8-c8b4-4896-ae58-c8d6d41d3c8d_P0Qs.jpg",
+      "cat": "india",
+      "bullets": [
+        "The scrutiny comes amid a wider controversy involving Nvidia, its former CEO Jensen Huang and Megaspeed."
+      ],
+      "summary": "Republican senators have questioned Commerce Secretary Howard Lutnick over delayed action against a Singapore-based company accused of diverting Nvidia chips to China. The scrutiny comes amid a wider controversy involving Nvidia, its former CEO Jensen Huang and Megaspeed.",
+      "fullText": "Republican senators have questioned Commerce Secretary Howard Lutnick over delayed action against a Singapore-based company accused of diverting Nvidia chips to China. The scrutiny comes amid a wider controversy involving Nvidia, its former CEO Jensen Huang and Megaspeed."
+    },
+    {
+      "id": "624i7h",
+      "title": "Bank of Maharashtra cyber attack: Emergency meeting of six banks, peeling back layers – Police race against fraudsters",
+      "url": "https://indianexpress.com/article/cities/mumbai/bank-of-maharashtra-cyberattack-rs-92-crore-pune-police-cbi-11014435/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797824103000,
+      "img": "https://images.indianexpress.com/2026/12/cyberattack.jpg",
+      "cat": "top",
+      "bullets": [],
+      "summary": "A senior officer associated with the investigation said the exercise had become a race against cybercriminals who were continuously transferring the money through successive layers of beneficiary accounts",
+      "fullText": "A senior officer associated with the investigation said the exercise had become a race against cybercriminals who were continuously transferring the money through successive layers of beneficiary accounts"
+    },
+    {
+      "id": "1qfxm22",
+      "title": "Bigg Boss 20&#8217;s Scout OP on the unaired finale act with Love Gill: &#8216;It summed up our journey&#8217;",
+      "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-scout-op-finale-act-love-gill-fight-mother-11014437/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797823850000,
+      "img": "https://images.indianexpress.com/2026/12/scout-op.png",
+      "cat": "top",
+      "bullets": [
+        "Rapper Yung DSA emerged as the winner and Qazi Touqeer stood in second place."
+      ],
+      "summary": "Scout OP bagged the third spot on Salman Khan-hosted Bigg Boss 20 on Sunday. Rapper Yung DSA emerged as the winner and Qazi Touqeer stood in second place.",
+      "fullText": "Scout OP bagged the third spot on Salman Khan-hosted Bigg Boss 20 on Sunday. Rapper Yung DSA emerged as the winner and Qazi Touqeer stood in second place."
+    },
+    {
+      "id": "s7ycja",
+      "title": "The Man Who Inspired ‘Dying to Survive’ Hopes to Quit the Drug He Fought For",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNekJxS2dBN3d0ZjNwZFJTRkxtUzZpckJ4dG02TFA5R3JOZ1ktX2ZXRWs3WTF1aVhIZkNZVnMtSXVreDRORnN6TWtpaXBRWlJWODBWWDVMOC1kYV80UFFGc3ZHMjM0Y1lrdzhZNTc0ZWlPVnJ2SjRTVlhpR05XcjVTQUhIYWlKLWhmVjhKU1RqVU5SeURnbTBJNWZoaXJDVTA5SkVFTDJHYklKWWhPb2M2RUF0cDlwcTlqVkozNVdzdEh0dlFDOHFDTjhRYw?oc=5",
+      "src": "Sixth Tone",
+      "dom": "news.google.com",
+      "ts": 1797823848000,
+      "img": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Breaking health coverage reported by Sixth Tone. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "141pa24",
+      "title": "Randeep Hooda Makes South Indian Debut With Kannada Film &#8216;Paraak&#8217; Opposite Sriimurali (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/",
+      "src": "Variety",
+      "dom": "variety.com",
+      "ts": 1797823800000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/Randeep-Hooda.jpg",
+      "cat": "entertainment",
+      "bullets": [
+        "Brand Studios is producing.",
+        "&#8220;The mythology [&#8230;]"
+      ],
+      "summary": "Randeep Hooda is set to make his first South Indian film with &#8220;Paraak,&#8221; a Kannada-language feature in which he plays a character inspired by Ashwatthama, the immortal warrior of the Hindu epic the &#8220;Mahabharata.&#8221; Kannada star Sriimurali co-stars in the film, which is the directorial debut of Halesh Kogundi. Brand Studios is producing. &#8220;The mythology [&#8230;]",
+      "fullText": "Randeep Hooda is set to make his first South Indian film with &#8220;Paraak,&#8221; a Kannada-language feature in which he plays a character inspired by Ashwatthama, the immortal warrior of the Hindu epic the &#8220;Mahabharata.&#8221; Kannada star Sriimurali co-stars in the film, which is the directorial debut of Halesh Kogundi. Brand Studios is producing. &#8220;The mythology [&#8230;]"
+    },
+    {
+      "id": "1xdnols",
+      "title": "From classrooms to international jobs: Delhi to set up career centres for youth",
+      "url": "https://indianexpress.com/article/cities/delhi/delhi-model-career-centres-youth-rekha-gupta-kapil-mishra-cabinet-skill-international-jobs-11014433/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797823789000,
+      "img": "https://images.indianexpress.com/2026/12/newsline-Guptamishra-2col.jpg",
+      "cat": "top",
+      "bullets": [],
+      "summary": "The government also plans to set up a project management unit (PMU) to guide the functioning of the centres and assess changing requirements in the employment market.",
+      "fullText": "The government also plans to set up a project management unit (PMU) to guide the functioning of the centres and assess changing requirements in the employment market."
+    },
+    {
+      "id": "rvxe5w",
+      "title": "LJP's Marathwada divisional president shot dead in Maharashtra's Beed",
+      "url": "https://www.hindustantimes.com/india-news/ljps-marathwada-divisional-president-shot-dead-in-maharashtras-beed-101797823536208.html",
+      "src": "Hindustan Times",
+      "dom": "hindustantimes.com",
+      "ts": 1797823699000,
+      "img": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/PTI12-16-2026-000220B-0_1797823613367_07mA_1797823627913_Pnf9_a52ca933-1290-4410-88c0-42d7d54c8dac_Y9W4.jpg",
+      "cat": "india",
+      "bullets": [],
+      "summary": "The incident occurred around 10.30 pm on Sunday in Ambajogai city, and the motive is not yet clear.",
+      "fullText": "The incident occurred around 10.30 pm on Sunday in Ambajogai city, and the motive is not yet clear."
+    },
+    {
+      "id": "1yil8x",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797823239000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+      "cat": "world",
+      "bullets": [],
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "fullText": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+    },
+    {
+      "id": "8w3fnt",
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+      "src": "Reuters",
+      "dom": "news.google.com",
+      "ts": 1797823221000,
+      "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "business",
+      "bullets": [],
+      "summary": "Breaking business coverage reported by Reuters. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "5ulihv",
+      "title": "New weight-loss injection combines two hormones to help people lose 20% of body weight",
+      "url": "https://indianexpress.com/article/health-wellness/fda-approves-glemway-cagrisema-weight-loss-injection-india-outlook-11014406/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797823215000,
+      "img": "https://images.indianexpress.com/2026/12/injection_0136a8.jpg",
+      "cat": "top",
+      "bullets": [
+        "What makes the drug different, who could benefit, and when might it be available in India?"
+      ],
+      "summary": "The FDA has approved Novo Nordisk’s once-weekly CagriSema, which combines semaglutide and cagrilintide. What makes the drug different, who could benefit, and when might it be available in India?",
+      "fullText": "The FDA has approved Novo Nordisk’s once-weekly CagriSema, which combines semaglutide and cagrilintide. What makes the drug different, who could benefit, and when might it be available in India?"
+    },
+    {
+      "id": "1s9f9yo",
+      "title": "The giant winter waves of Nazare, Portugal are back",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+      "src": "Al Jazeera",
+      "dom": "aljazeera.com",
+      "ts": 1797823153000,
+      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797823135.jpg?resize=1920%2C1080&quality=80",
+      "cat": "world",
+      "bullets": [],
+      "summary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+      "fullText": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres."
+    },
+    {
+      "id": "9bnvpq",
+      "title": "How to stay fit after 40 while lowering the risk of exercise injuries",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeC1qTFlodVJ4V3dkdEpNM3lVWTk3UVZlY0JybXdIUXBtajVyUE53YTNiTXp3aDB6VlBHRUU4N19QRDdCZl9KQnkxcWVwb3U5U1R6amdMYXF6SVMzbW53X3dHUTJtdFNYX0FmMEd6c0RBODVpbjUzaURWRzlSTUo3aExLZEQ3dC0zdzY0UnNBNk9VbXJCZzBFSHZ4WERUeHZxT3ZlcE1DOTk4RjI3bHlUWV92aURJVE83YXVGNVRWQXVJUEwtZXcyZTN30gHPAUFVX3lxTE8tMlYxZ0V1ODVIZE0zNkwyb0RrN0VPdU1tOGZWOW1JNnNOZVh6QzhGbVlDNnp5VXlFNHlxTUF2V2RuSmFjOUFhYnJFUk5XQlBsMU9fNU9vSjBtYUNTcEpWdThyRkhMVGtTQmo1VUdfU3dMUmZLS3lTQkRKeUViYUlLZ0N2MXhKYVExQk0xNXFwZnJ6aC1NWnRpZnhyU0k4MHN3NzlCUHUtVjhwTEM5N05HNnZMbGxzbUI3Y1o0c2U1VDBkX0NFSElwSGEwTWJEUQ?oc=5",
+      "src": "Business Standard",
+      "dom": "news.google.com",
+      "ts": 1797823131000,
+      "img": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Breaking health coverage reported by Business Standard. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "1pbcu5a",
+      "title": "Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq",
+      "url": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797823078000,
+      "img": "https://th-i.thgim.com/public/news/national/sp9sy0/article71839986.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-21%20at%208.11.02%20AM%201.jpeg",
+      "cat": "india",
+      "bullets": [],
+      "summary": "Shipping Ministry said it is in regular contact with the ship management company and the concerned authorities to ensure the ongoing security and well-being of the seafarers",
+      "fullText": "Shipping Ministry said it is in regular contact with the ship management company and the concerned authorities to ensure the ongoing security and well-being of the seafarers"
+    },
+    {
+      "id": "13qg37q",
+      "title": "Rashmika Mandanna's character sets out to find her missing father in action-packed ‘Mysaa’ trailer; film",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPVUdNVlotWkt3Qk1PUjlETkE4c1lLQ2pNNXdSZUpBZmE0NFJRQkZFZzIwYzgteHhYM2prYVQzMXliODRFeTV3RjJEbVUyMW9yMm5wSk5fNkZYdGF4ZFNtRld2SDVnRkpkb25vWWMzSU5LbDJnbV9CdnBnekFlMllKRTVRSmhocnF0dE1oREJRTVFMc3dHLWswbi1mZWZXRFVTMENCVGpUSEZjbWo3TmVFeTVQMWkyalBKUVg5anJOVTEzaGhxcUdSRFlrOXJkcVZYMlhsV1VCRTVkaG4yTlIycTBOaWNzVDNqTGxfTkc2V1ZGVzZMYlNFc0RURjUtMlBQN1R0VTl0XzdoSm5HdG11bFBKYzNPRmp0anhaYkhwRV9oa3BJeUFsTXQwcG52ODVxR2xtMnpvZVl2QzUwUG5tQ2NRV0dpbEnSAcwCQVVfeXFMUEJwNW5YVGxMUFIzX01UWUF4YlhCWFhUUmdHbUwzc3hnNVdFVUFWOUk5TkZMUXAxY2xUU01xLUoyMEZSdmJ3b0l2Y2NJb3R5eWF1alYta1hpTllxXy1uU09NbWdxb3VTQ1I4RDUtMnA5TVE0ZmZmLVk0U2JOSC1WUjhuaFZXazZxWUVMeGhUTE1wbjllaFhKQ0RkTkwyUURmWmRxNGFlQVJzQ1pseTJaNU5oaUczUHRWQWFiNjhNRl9TLWtLQjJ0N2JnN3g4QjUxQkNGLTZKMlB2d0xhbVhGMTVyWWRwRS1qTFFwQ0g0ck9ZcUstNDVTY2tUaWl5TmRuQXNfYzBRdnJuOEdZeU9fRGVVNWhOZGs2amRudFp0N2REdTZxdkxkQnhrQVd3TGdKTFFTeVNfVkVrTGFjenZ0OHNCcnd2QkZWYXRXVmQ?oc=5",
+      "src": "The Times of India",
+      "dom": "news.google.com",
+      "ts": 1797823020000,
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "entertainment",
+      "bullets": [],
+      "summary": "Breaking entertainment coverage reported by The Times of India. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "pe3q5w",
+      "title": "Bengal coal mine blast LIVE: Families of trapped miners accuse authorities of negligence, threaten road blockade",
+      "url": "https://www.hindustantimes.com/india-news/bengal-coal-mine-blast-live-updates-asansol-chinakuri-mine-rescue-operation-death-toll-trapped-miners-army-ndrf-news-101797821638175.html",
+      "src": "Hindustan Times",
+      "dom": "hindustantimes.com",
+      "ts": 1797822957000,
+      "img": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/INDI_1797822341959_Ts7I_1797822342125_KrBd_e227c10b-e0cc-4d64-a2ed-ae70455c7f27_PIA4.jpg",
+      "cat": "india",
+      "bullets": [
+        "3 coal mine have alleged negligence and delays in rescue efforts, demanding their safe recovery.",
+        "PM Narendra Modi reviewed rescue efforts during the second day of the BJP National Executive meeting on Sunday."
+      ],
+      "summary": "Bengal coal mine blast LIVE: Relatives of miners trapped in Chinakuri No. 3 coal mine have alleged negligence and delays in rescue efforts, demanding their safe recovery. PM Narendra Modi reviewed rescue efforts during the second day of the BJP National Executive meeting on Sunday.",
+      "fullText": "Bengal coal mine blast LIVE: Relatives of miners trapped in Chinakuri No. 3 coal mine have alleged negligence and delays in rescue efforts, demanding their safe recovery. PM Narendra Modi reviewed rescue efforts during the second day of the BJP National Executive meeting on Sunday."
+    },
+    {
+      "id": "1hzol33",
+      "title": "Copper mine in Chile still spilling contaminated water into river",
+      "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+      "src": "Al Jazeera",
+      "dom": "aljazeera.com",
+      "ts": 1797822923000,
+      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26353819951665-1797820192.jpg?resize=1920%2C1440",
+      "cat": "world",
+      "bullets": [],
+      "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+      "fullText": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes."
+    },
+    {
+      "id": "mszdxn",
+      "title": "‘Plug loopholes’: JD(U) chief Sanjay Jha calls for a more rigorous Bihar prohibition law",
+      "url": "https://www.hindustantimes.com/india-news/plug-loopholes-jd-u-chief-sanjay-jha-calls-for-a-more-rigorous-bihar-prohibition-law-101797821951358.html",
+      "src": "Hindustan Times",
+      "dom": "hindustantimes.com",
+      "ts": 1797822881000,
+      "img": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/PTI12-13-2026-000448B-0_1797822706467_vV6D_1797822717816_Fng0_b75793a0-02a1-455b-a2b5-cb92dc0b1bc6_4LVP.jpg",
+      "cat": "india",
+      "bullets": [],
+      "summary": "Sanjay Kumar Jha noted that the objective behind the ban was positive, and a large number of people had given up drinking after it came into force.",
+      "fullText": "Sanjay Kumar Jha noted that the objective behind the ban was positive, and a large number of people had given up drinking after it came into force."
+    },
+    {
+      "id": "k6q0gd",
+      "title": "&#8216;The Gilded Age&#8217; Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-peggy-denee-benton-interview-1236781192/",
+      "src": "The Hollywood Reporter",
+      "dom": "hollywoodreporter.com",
+      "ts": 1797822694000,
+      "img": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/denee-benton_6.jpg?w=1440&#038;h=810&#038;crop=1",
+      "cat": "entertainment",
+      "bullets": [],
+      "summary": "Following the season finale, Benton also speaks on behind the scenes developments, namely departing co-showrunner Sonja Warfield’s impact and what excites her about season five co-showrunner Davita Scarlett following in Warfield’s footsteps alongside the show’s creator Julian Fellowes.",
+      "fullText": "Following the season finale, Benton also speaks on behind the scenes developments, namely departing co-showrunner Sonja Warfield’s impact and what excites her about season five co-showrunner Davita Scarlett following in Warfield’s footsteps alongside the show’s creator Julian Fellowes."
+    },
+    {
+      "id": "qd56wd",
+      "title": "From Rs 20,000 to zero: Rooftop solar can slash power bills, but why aren&#8217;t more Delhi homes signing up?",
+      "url": "https://indianexpress.com/article/delhi/delhi-hardlook-rooftop-solar-push-subsidy-terrace-rights-free-power-hurdles-11014407/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797822619000,
+      "img": "https://images.indianexpress.com/2026/12/solar-1-1.jpg",
+      "cat": "top",
+      "bullets": [
+        "The Indian Express takes a look at how the transition is unfolding on the ground, and the challenges that remain — from limited terrace space to the economics…"
+      ],
+      "summary": "Delhi is betting big on rooftop solar panels, offering subsidies to get more households to switch to cleaner energy. The Indian Express takes a look at how the transition is unfolding on the ground, and the challenges that remain — from limited terrace space to the economics of switching.",
+      "fullText": "Delhi is betting big on rooftop solar panels, offering subsidies to get more households to switch to cleaner energy. The Indian Express takes a look at how the transition is unfolding on the ground, and the challenges that remain — from limited terrace space to the economics of switching."
+    },
+    {
+      "id": "1khuu70",
+      "title": "Two ships with Indian seafarers attacked in West Asia, minister says all 40 seamen safe",
+      "url": "https://indianexpress.com/article/india/indian-seafarers-safe-after-drone-attack-on-tanker-near-iraq-projectile-strike-in-red-sea-11014424/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797822514000,
+      "img": "https://images.indianexpress.com/2026/12/Photo-2026-12-21T090744.008.jpg",
+      "cat": "top",
+      "bullets": [],
+      "summary": "40 Indian seafarers are safe after an oil tanker was targeted in a drone attack near Iraq and an LPG tanker was hit by a projectile in the Red Sea.",
+      "fullText": "40 Indian seafarers are safe after an oil tanker was targeted in a drone attack near Iraq and an LPG tanker was hit by a projectile in the Red Sea."
+    },
+    {
+      "id": "mz47nu",
+      "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797822463000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
+      "cat": "world",
+      "bullets": [],
+      "summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+      "fullText": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead."
+    },
+    {
+      "id": "an3ev2",
+      "title": "Lance Henriksen, Star of &#8216;Aliens,&#8217; &#8216;Millennium,&#8217; Dies at 86",
+      "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
+      "src": "Variety",
+      "dom": "variety.com",
+      "ts": 1797822455000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/1202156285.jpg",
+      "cat": "entertainment",
+      "bullets": [
+        "His obit was posted on his official Facebook page.",
+        "&#8220;Family and friends will remember his generous spirit, his impish and often [&#8230;]"
+      ],
+      "summary": "Lance Henriksen, who played the android Bishop in the &#8220;Alien&#8221; franchise, starred in Fox&#8217;s cult hit series &#8220;Millennium&#8221; and played the police detective in the original &#8220;The Terminator,&#8221; died Dec. 17. He was 86. His obit was posted on his official Facebook page. &#8220;Family and friends will remember his generous spirit, his impish and often [&#8230;]",
+      "fullText": "Lance Henriksen, who played the android Bishop in the &#8220;Alien&#8221; franchise, starred in Fox&#8217;s cult hit series &#8220;Millennium&#8221; and played the police detective in the original &#8220;The Terminator,&#8221; died Dec. 17. He was 86. His obit was posted on his official Facebook page. &#8220;Family and friends will remember his generous spirit, his impish and often [&#8230;]"
+    },
+    {
+      "id": "gt704y",
+      "title": "CTET December 2026: Provisional Answer Key Expected To Be Out Soon, Check How To Access",
+      "url": "https://www.ndtv.com/education/ctet-december-2026-provisional-answer-key-expected-to-be-out-soon-check-how-to-access-12492190#publisher=newsstand",
+      "src": "NDTV",
+      "dom": "ndtv.com",
+      "ts": 1797822305000,
+      "img": "https://c.ndtvimg.com/2024-08/q1fg70h8_teacher-trasnfer-policy-_625x300_08_August_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "cat": "india",
+      "bullets": [],
+      "summary": "CBSE is likely to release the CTET 2026 December session provisional answer key soon on the official website, ctet.nic.in along with the response sheet.",
+      "fullText": "CBSE is likely to release the CTET 2026 December session provisional answer key soon on the official website, ctet.nic.in along with the response sheet."
+    },
+    {
+      "id": "ax8q4q",
+      "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+      "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+      "src": "Al Jazeera",
+      "dom": "aljazeera.com",
+      "ts": 1797822205000,
+      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-17T234520Z_515101396_RC29LNAQ3R8L_RTRMADP_3_TECH-AI-1797812755_b09c73-1797813090.jpg?resize=1200%2C630&quality=80",
+      "cat": "world",
+      "bullets": [],
+      "summary": "ChatGPT creator says agents created by experimental model took steps to preserve &#039;self and collective identity&#039;.",
+      "fullText": "ChatGPT creator says agents created by experimental model took steps to preserve &#039;self and collective identity&#039;."
+    },
+    {
+      "id": "1dmk06a",
+      "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
+      "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
+      "src": "Variety",
+      "dom": "variety.com",
+      "ts": 1797822000000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/TheGildedAge-finale-postmortem-Coon-Spector-Baranski-Nixon.jpg",
+      "cat": "entertainment",
+      "bullets": [
+        "The sun has now set on another season of “The Gilded Age,” and true to an action-packed installment of HBO’s hit costume drama, this finale had everything: A…"
+      ],
+      "summary": "SPOILER ALERT: This story contains plot details from “Break the Glass,” the Season 4 finale of “The Gilded Age,” now streaming on HBO Max. The sun has now set on another season of “The Gilded Age,” and true to an action-packed installment of HBO’s hit costume drama, this finale had everything: A shotgun wedding! Marital [&#8230;]",
+      "fullText": "SPOILER ALERT: This story contains plot details from “Break the Glass,” the Season 4 finale of “The Gilded Age,” now streaming on HBO Max. The sun has now set on another season of “The Gilded Age,” and true to an action-packed installment of HBO’s hit costume drama, this finale had everything: A shotgun wedding! Marital [&#8230;]"
+    },
+    {
+      "id": "l4ecwm",
+      "title": "&#8216;The Gilded Age&#8217; Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-showrunners-interview-1236781169/",
+      "src": "The Hollywood Reporter",
+      "dom": "hollywoodreporter.com",
+      "ts": 1797822000000,
+      "img": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/morgan-spector-carrie-coon-e1797821884517.jpg?w=1440&#038;h=810&#038;crop=1",
+      "cat": "entertainment",
+      "bullets": [],
+      "summary": "Fellowes and Warfield share why they chose to address unwed pregnancy with Marian and Larry, Agnes and Ada’s sibling dynamic, interracial dating, and the Statue of Liberty’s New York City arrival, among other topics in the fourth season of HBO&#039;s hit drama, which now looks ahead to season five.",
+      "fullText": "Fellowes and Warfield share why they chose to address unwed pregnancy with Marian and Larry, Agnes and Ada’s sibling dynamic, interracial dating, and the Statue of Liberty’s New York City arrival, among other topics in the fourth season of HBO&#039;s hit drama, which now looks ahead to season five."
+    },
+    {
+      "id": "5uc6s8",
+      "title": "Delhi weather: IMD warns of dense fog on 22-23 December; fog alert for UP, Bihar, snowfall likely in J&K",
+      "url": "https://www.livemint.com/news/india/delhi-weather-imd-warns-of-dense-fog-on-december-22-23-up-bihar-face-fog-alert-snowfall-likely-in-jk-11797821491547.html",
+      "src": "Mint",
+      "dom": "livemint.com",
+      "ts": 1797821905000,
+      "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/AQI_1797821552658_tcYW_1797821552757_lNQ8_dd5f6a34-3b20-475c-b04b-a4f5f9205067_Dpfm.jpg",
+      "cat": "india",
+      "bullets": [
+        "The IMD has also issued dense fog warnings for several states across India."
+      ],
+      "summary": "Delhi is likely to experience shallow to moderate fog during the morning hours on 21 December, with temperatures expected to range from 8°C to 24°C. The IMD has also issued dense fog warnings for several states across India.",
+      "fullText": "Delhi is likely to experience shallow to moderate fog during the morning hours on 21 December, with temperatures expected to range from 8°C to 24°C. The IMD has also issued dense fog warnings for several states across India."
+    },
+    {
+      "id": "1qherz2",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797821327000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
+      "cat": "world",
+      "bullets": [],
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "fullText": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
+    },
+    {
+      "id": "l2po4f",
+      "title": "Tamil Nadu: Doctors absent in several additional Primary Health Centres across Tenkasi",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQak1DcDEyV2laUEZyV1hsN0FYXzNOMFMyMzkyeEZBZ1NXRkhTRVU1ZnIyMWdEUzZQOThPbmJyc090NVVwX0RBYllTZkNfcnNvOHNwWHFlWW5zYmxZTmxJX3kzYzNOQ2V3N2hlRjFlSG5uY1Y2NXBwRjRDNTNUQTJ3ZGxjUEsydEVsX0xjS3QzTFUwSjhiN0NzZndGRG1meG9mVnVzYktROXhXdGlFQlJfdWFDVkR3ZXYwRXZ0aHdxYURwcUNzMk84ZDcwUmVzZ08ycElsSUpaUVNkR19rNXkzUkJB0gHvAUFVX3lxTE9ieGpvY3pxMmNrbXpZRGM1MVhFZFhpdlJqNnFWU0dUX0RLMVBKUkxWcXZmMzFEMXdQQzdhUWRLNGNqcFdEUEZnaWw0T1RkR0FPYmJ5WXFmLVVDTnBTc1VtS0dYWlB3WEI1MWRtT01veG1vc052RXhzMkc2VUpVOGZHNmNGeWNWSDhCUEtqd1NBWF9xanJXYmk1eUYwMDRUMk00Y00zT1NBbUU1bEltT0FocE5kc1Z2OFZPM2N5U29DRnJ4c0lKSnFZV2Q4aTJ3NlNKcUNnd3dpUE5VSGhsbXJhX2xxRG1WNk1MTkhpSkJJ?oc=5",
+      "src": "The New Indian Express",
+      "dom": "news.google.com",
+      "ts": 1797821305000,
+      "img": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Breaking health coverage reported by The New Indian Express. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "1n5e2p4",
+      "title": "OpenAI faces harsher demands from lenders, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+      "src": "Reuters",
+      "dom": "news.google.com",
+      "ts": 1797820973000,
+      "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "business",
+      "bullets": [],
+      "summary": "Breaking business coverage reported by Reuters. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "u2v97q",
+      "title": "Lance Henriksen, Actor in &#8216;Aliens&#8217; and &#8216;Millennium,&#8217; Dies at 86",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/",
+      "src": "The Hollywood Reporter",
+      "dom": "hollywoodreporter.com",
+      "ts": 1797820507000,
+      "img": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Lance-Henriksen.jpg?w=1296&#038;h=730&#038;crop=1",
+      "cat": "entertainment",
+      "bullets": [],
+      "summary": "Deeply committed to his work, he also was memorable in ‘Pumpkinhead,’ ‘Near Dark,’ ‘Hard Target’ and lots more.",
+      "fullText": "Deeply committed to his work, he also was memorable in ‘Pumpkinhead,’ ‘Near Dark,’ ‘Hard Target’ and lots more."
+    },
+    {
+      "id": "1o02hcm",
+      "title": "‘Love Bite’ box office collection day 3: Santhanam starrer sees 23.3% jump on Sunday; collects Rs. 8.55 c",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVDdtUVZnTzJjMEdFR1VmWnpZbmVSRGJTTjJCWHhXaWgyOHZpc2tZTHJGeXhRU1dkWVFwcnNuXzZwb3JWSWxiQ0pRR3hzUjEyd0pDcTlKblkyQWVNYUViMVE0cENYMmpmdEZaWlNkVnFMV2NSdWR6a2dwVHhFWmo5VFA4aE1WMFRQZ1VZOGwyRDVfLWQxM1F1anJkVzB2WTFZVTBSRk1lMVhRUEo0OTk4M0JmeDJqVGFJS3dlYTZrRzF2TExUQ2p4eVdpdEFDcF9LSG9VT1M2SzVwX0VaSnlZNWxqWWRLUTlNZmZZZXpES2FSbHp1Y0tORld1M1ZpV1NzM0UxUVBlWk1sU2tQSER2S3VaVU0zQXA5eDQxdWltQVlfQWdRdlFPZ1hFV3JxbEl1WWp5amhENHAyUUNJZEZfRWota3rSAcoCQVVfeXFMUDktQVg0TmZReDhYVHBySGoyVVBZZkFpU25YQXhzZXBuTWRHaG5FTGxJcG5KZzBFd2Y0dHF3VFhmSkIxQmszMXdkbUx5MnRwQWZQZnhlZ01NYUxWSWxpQ0l1V0tpRHRSS2I5R0huTXZwYmU1VUpvRHI4TlFITVBQQWpPUzk0RXN3c2o3SkdqY0dzS2JrdUdTTnpuaVZVNE1zUmdTOXNIMG5TemxHdVF3ZzJtOTItWm1icXJId0ZQSkpBaGk0OTVoQU5Vd0I5VFR5d0ZTcFZSUzZKZC15ak84OERZLUZGMmtKZjNLbzFQS1JBZ0IyU2d5RWt0bkItQ25LQWsyeDhIdmYxMG9vZVNXMGxheXVqUXV4RVExRDVGbGRZQndubDgwVE42aWZjTmFRTE4tMmhKZ1JLRFlZUlZrTEpFRUplUlE5RWRB?oc=5",
+      "src": "The Times of India",
+      "dom": "news.google.com",
+      "ts": 1797820380000,
+      "img": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "entertainment",
+      "bullets": [],
+      "summary": "Breaking entertainment coverage reported by The Times of India. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "r7llah",
+      "title": "Rs 5,000 Cap, No Political Ties, Paper Ballots: Maharashtra unveils plan for student elections",
+      "url": "https://indianexpress.com/article/cities/mumbai/maharashtra-student-elections-college-plan-no-money-political-ties-paper-ballots-11014360/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797820249000,
+      "img": "https://images.indianexpress.com/2026/12/maharashtra-students-election.jpg",
+      "cat": "local",
+      "bullets": [],
+      "summary": "Three decades after campus polls were scrapped over violence and political interference, a state appointed panel proposes simultaneous elections across colleges and universities, digital campaigning, strict age limits and same day results, with the entire process to conclude before September 15 every year.",
+      "fullText": "Three decades after campus polls were scrapped over violence and political interference, a state appointed panel proposes simultaneous elections across colleges and universities, digital campaigning, strict age limits and same day results, with the entire process to conclude before September 15 every year."
+    },
+    {
+      "id": "osyksn",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "src": "Al Jazeera",
+      "dom": "aljazeera.com",
+      "ts": 1797819907000,
+      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797819872.jpg?resize=1920%2C1080&quality=80",
+      "cat": "world",
+      "bullets": [],
+      "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "fullText": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis."
+    },
+    {
+      "id": "vjq795",
+      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaTRNcTQzQjlRRXMwcjhTUlVLQ21IUXROTEZxRWFNRXMwVGI5TjMzdkdhRFZYNVhXMlZaTmhIeDluVlQzOWg5SGlZWWwyOVd1ei0zUUpLWmdQNUVDeEhXN0dRRHhGa3Y2aFJIWDZzS0FyZC1oUXpYekxXWHdDQ1M0d0diakJqQnRIMGliRGJxQjNYcG4zZmRiNHZlMWVLbGYwbGE1RmRaWERwT3NoVE85NUxud29uVTFnRk9wYmhOY0tsSjI2SlRnc1cwWHZIZFR0X3I3MEV5QVhEak96T0lDVGg0TVBFU1RkRmhiVGNLOWRmS0hEd1E?oc=5",
+      "src": "The Economic Times",
+      "dom": "news.google.com",
+      "ts": 1797819719000,
+      "img": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Breaking health coverage reported by The Economic Times. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "wk75fu",
+      "title": "Why 150 fisherwomen are refusing to leave one of Mumbai’s biggest fish markets",
+      "url": "https://indianexpress.com/article/cities/mumbai/150-fisherwomen-mumbai-biggest-fish-markets-11014376/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797819450000,
+      "img": "https://images.indianexpress.com/2026/12/fish-market.jpg",
+      "cat": "local",
+      "bullets": [],
+      "summary": "Facing eviction from the 55-year-old CSM Fish Market, fisherwomen fear losing their livelihoods as the BMC seeks to relocate the Rs 1,500 crore fish trading hub to a Crawford Market basement.",
+      "fullText": "Facing eviction from the 55-year-old CSM Fish Market, fisherwomen fear losing their livelihoods as the BMC seeks to relocate the Rs 1,500 crore fish trading hub to a Crawford Market basement."
+    },
+    {
+      "id": "ltquhx",
+      "title": "A Chennai showdown for Ajith & Unni Mukundhan",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOei1DNmQ2bnlicVU5R3Y2YjdYUk9qNTRzSmFrRVhZWEVMNkJBYkdBZUZBLVVyOUxwYzkzLTdOdGhsLVNMTXh2MjNId2JuckZmc2NYSmVsbVhKRnB0NTJSUzkzUFlQOGxhUEpCcDlpMUtrOFFJeHdVMC12Y09FUm53dlFISDVGMFU1RzlGeFFudTJpenJVSkhieXpWVVA4Z1YxeEI5TUZ1a0NmZDFFRDBJeGFVV3JwOExCNW11enc2ZHpaVEFyX2k1Z1ZlSGVGekQxTUpR0gHYAUFVX3lxTE5oU25WcGdFNWk0alhBUmRMUkUwR1M3djdZSWxVRGxyc0FadUtXZXBMSXMyNHBORlVVX3pKaUdrQWlGang1NGlDSG1FX0d2bkQ2UmFhYTBPQXIyYzc1N016UFo0TGJaY2tHaGtzM0c1cHlEdlg0LWo2cDhjN0V4N21rYnpFaDA5dWFfMGFFS1VfanV3eUs3X1ZBM1hXVlVaSks1blptVDVacGFIOTdPVjduUFVJaDFjNHR5WXlPeGs2M0tRMVNTSURwYkhlSklyWndZOUZLbUg3aQ?oc=5",
+      "src": "The Times of India",
+      "dom": "news.google.com",
+      "ts": 1797819360000,
+      "img": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "entertainment",
+      "bullets": [],
+      "summary": "Breaking entertainment coverage reported by The Times of India. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "ssux6g",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797819032000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
+      "cat": "world",
+      "bullets": [],
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "fullText": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014."
+    },
+    {
+      "id": "10d61jo",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797818965000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+      "cat": "world",
+      "bullets": [],
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "fullText": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+    },
+    {
+      "id": "pu7orz",
+      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms",
+      "src": "Economic Times",
+      "dom": "economictimes.indiatimes.com",
+      "ts": 1797818739000,
+      "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-49228,resizemode-75,msid-136908211/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks.jpg",
+      "cat": "business",
+      "bullets": [
+        "Brent rose 0.53% to $90.50, while February WTI futures added 0.62% to $81.19 a barrel.",
+        "Both benchmarks advanced last week amid Iranian and Houthi attacks, with risks along the Strait of Hormuz and Bab el-Mandeb keeping freight costs elevated, Goldman Sachs said."
+      ],
+      "summary": "Oil prices climbed on Monday as attacks on regional energy infrastructure and tankers intensified concerns over supply and shipping. Brent rose 0.53% to $90.50, while February WTI futures added 0.62% to $81.19 a barrel. Both benchmarks advanced last week amid Iranian and Houthi attacks, with risks along the Strait of Hormuz and Bab el-Mandeb keeping freight costs elevated, Goldman Sachs…",
+      "fullText": "Oil prices climbed on Monday as attacks on regional energy infrastructure and tankers intensified concerns over supply and shipping. Brent rose 0.53% to $90.50, while February WTI futures added 0.62% to $81.19 a barrel. Both benchmarks advanced last week amid Iranian and Houthi attacks, with risks along the Strait of Hormuz and Bab el-Mandeb keeping freight costs elevated, Goldman Sachs said."
+    },
+    {
+      "id": "2rnfbh",
+      "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5",
+      "src": "Reuters",
+      "dom": "news.google.com",
+      "ts": 1797817955000,
+      "img": "https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "world",
+      "bullets": [],
+      "summary": "Breaking world coverage reported by Reuters. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "1cqnvjq",
+      "title": "Gujarat AAP MLA’s office set on fire, computers stolen",
+      "url": "https://indianexpress.com/article/cities/ahmedabad/gujarat-aap-mlas-office-set-on-fire-computers-stolen-11014349/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797817478000,
+      "img": "https://images.indianexpress.com/2026/12/gopal-italia-1_20261221014359.jpg",
+      "cat": "local",
+      "bullets": [
+        "Some unidentified perpetrators entered the office by breaking the lock of the rear door around 2 am and set the building on fire with petrol, he said."
+      ],
+      "summary": "Parmar said that the police found that the power supply fuse of the one-storey office had been removed. Some unidentified perpetrators entered the office by breaking the lock of the rear door around 2 am and set the building on fire with petrol, he said.",
+      "fullText": "Parmar said that the police found that the power supply fuse of the one-storey office had been removed. Some unidentified perpetrators entered the office by breaking the lock of the rear door around 2 am and set the building on fire with petrol, he said."
+    },
+    {
+      "id": "1bwm4mp",
+      "title": "700 farmers detained ahead of Chandigarh march, released after signing affidavits",
+      "url": "https://indianexpress.com/article/cities/chandigarh/farmers-detained-chandigarh-march-released-signing-affidavits-11014337/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797817435000,
+      "img": "https://images.indianexpress.com/2026/12/Punjab-Police-detain-farmers_535343.jpg",
+      "cat": "local",
+      "bullets": [],
+      "summary": "By late night majority of the detained farmers were released and after signing affidavits they were also given their tractor-trollies.",
+      "fullText": "By late night majority of the detained farmers were released and after signing affidavits they were also given their tractor-trollies."
+    },
+    {
+      "id": "1r5szsm",
+      "title": "What is the purpose of Dry January?",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNFNlQnU3UXZUSmhVS0p4VWpDbEhyOUZNTTcyOHFrMWZic19maWI0SFAySFpfOXQyN1huaWJhRzlVazRJU1FEcHRCQUVEd2dTdXJVQ3dRcjNWSG5xSmZoUA?oc=5",
+      "src": "WebMD",
+      "dom": "news.google.com",
+      "ts": 1797817218000,
+      "img": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Breaking health coverage reported by WebMD. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "1erjnsk",
+      "title": "How much debt is Maharashtra really in? Rs 28,325 crore more than its budget shows",
+      "url": "https://indianexpress.com/article/cities/mumbai/how-much-debt-is-maharashtra-really-in-rs-28325-crore-more-than-its-budget-shows-11014318/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797817096000,
+      "img": "https://images.indianexpress.com/2026/12/cag-1-1_20261112180617_20261221013745.jpg",
+      "cat": "local",
+      "bullets": [],
+      "summary": "CAG flags Maharashtra’s Rs 28,325 crore in loans raised through government-owned corporations that Maharashtra must repay but which are not reflected in its budget, understating the state’s true debt burden.",
+      "fullText": "CAG flags Maharashtra’s Rs 28,325 crore in loans raised through government-owned corporations that Maharashtra must repay but which are not reflected in its budget, understating the state’s true debt burden."
+    },
+    {
+      "id": "1d4bgpa",
+      "title": "Maatrubhumi Box Office Collection Day 17: Salman Khan's Film Gets Slow Response, Earns Just Rs 20 Lakh On Weekend",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUE1QV0FGaHZHNUdnU3JTbmRIS2ctUDhCTXg2amNONS05LVdZeGE5eU5MMnZ4ZVVHakIwS2g5OURzZkd0SHh4a1VoZzUtbkRHbmExZ2hwclhxeU54elh2NlRyUzZPZXl3ZVFtTm5WTHBQLWExbjg2ZTRxOUZZd2g0RzlzOHU5ZDFscU9wMlZ6VGZ1V3RyVXJvUEQ5LTk5Y2UzZEwtaEFTS3pWR2RYc3J5NUE2R3QxU2VJRnlMdE1xaHFVVjJGTVJ2aUsyTlUyMEhZdl9EY2xyTEFMTGs0Q0tzUThrY3JMdUpMQ3djS191OXFvdw?oc=5",
+      "src": "NDTV Profit",
+      "dom": "news.google.com",
+      "ts": 1797817072000,
+      "img": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "entertainment",
+      "bullets": [],
+      "summary": "Breaking entertainment coverage reported by NDTV Profit. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "1w9wycz",
+      "title": "‘No law and order in Punjab’: Kharge meets slain Congress leader’s family",
+      "url": "https://indianexpress.com/article/chandigarh/mallikarjun-kharge-kharar-visit-kamal-kishore-sharma-murder-punjab-law-and-order-11014325/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797816866000,
+      "img": "https://images.indianexpress.com/2026/12/kharge-kamal-kishore-sharma-punjab.jpg",
+      "cat": "local",
+      "bullets": [],
+      "summary": "Kamal Kishore Sharma, 60, was shot dead Wednesday by unidentified assailants who opened fire as he got into his car after leaving Punjab Pradesh Congress Committee office in Sector 15, Chandigarh.",
+      "fullText": "Kamal Kishore Sharma, 60, was shot dead Wednesday by unidentified assailants who opened fire as he got into his car after leaving Punjab Pradesh Congress Committee office in Sector 15, Chandigarh."
+    },
+    {
+      "id": "1ya02x2",
+      "title": "Body parts found scattered across Kerala village, Odisha couple held for murder",
+      "url": "https://indianexpress.com/article/cities/thiruvananthapuram/body-parts-found-scattered-across-kerala-village-odisha-couple-held-for-murder-11014226/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797816608000,
+      "img": "https://images.indianexpress.com/2026/12/odisha-murder.webp",
+      "cat": "local",
+      "bullets": [
+        "Two days later, the owner of a plywood factory came forward"
+      ],
+      "summary": "Following the discovery of the body parts, police urged the public to report if anyone was missing. Two days later, the owner of a plywood factory came forward",
+      "fullText": "Following the discovery of the body parts, police urged the public to report if anyone was missing. Two days later, the owner of a plywood factory came forward"
+    },
+    {
+      "id": "u054f0",
+      "title": "Accuracy of emergency physicians in estimating cervical dilatation in standardized simulated labour scenarios",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHaUZRTVlVVmVxXzVvQzV2YnJMaERXZkM3QkdTOHl0RWJRSnFXQUpaSFF1dXY1cUxINUhPNm0tY2xBRkJ2ZkVxWUt5R2Uyck0wby1QOGl6bEdZZ1VJbHRv?oc=5",
+      "src": "Nature",
+      "dom": "news.google.com",
+      "ts": 1797816411000,
+      "img": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Breaking health coverage reported by Nature. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "1f5n7d1",
+      "title": "A restaurant shooting, a ‘truce’ that turned deadly: How old gang rivalry led to 3 killings in Bihar",
+      "url": "https://indianexpress.com/article/cities/patna/a-restaurant-shooting-a-truce-that-turned-deadly-how-old-gang-rivalry-led-to-3-killings-in-bihar-11014241/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797816318000,
+      "img": "https://images.indianexpress.com/2026/12/IMG_8129.jpg",
+      "cat": "local",
+      "bullets": [],
+      "summary": "What initially appeared to be another instance of gang violence in Bihar has unravelled into a story of an old rivalry, trusted acquaintances allegedly turning informers, a proposed peace meeting and a carefully planned ambush.",
+      "fullText": "What initially appeared to be another instance of gang violence in Bihar has unravelled into a story of an old rivalry, trusted acquaintances allegedly turning informers, a proposed peace meeting and a carefully planned ambush."
+    },
+    {
+      "id": "oz1x5r",
+      "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show&#8217;s Premiere: ‘It’s a Very Emotional Issue’",
+      "url": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
+      "src": "Variety",
+      "dom": "variety.com",
+      "ts": 1797815907000,
+      "img": "https://variety.com/wp-content/uploads/2026/12/janet-mcteer_0.jpg",
+      "cat": "entertainment",
+      "bullets": [
+        "Rowling, author of the original book series, has long been outspoken about her controversial views on the community, biological sex and gender identity, prompting several of the [&#8230;]"
+      ],
+      "summary": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s forthcoming “Harry Potter” series, is speaking about her “support” for the transgender community ahead of the show’s premiere. J.K. Rowling, author of the original book series, has long been outspoken about her controversial views on the community, biological sex and gender identity, prompting several of the [&#8230;]",
+      "fullText": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s forthcoming “Harry Potter” series, is speaking about her “support” for the transgender community ahead of the show’s premiere. J.K. Rowling, author of the original book series, has long been outspoken about her controversial views on the community, biological sex and gender identity, prompting several of the [&#8230;]"
+    },
+    {
+      "id": "bjwofz",
+      "title": "NSE’s investor base crosses 14 crore, Maharashtra tops with 2.1 crore",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nses-investor-base-crosses-14-crore-maharashtra-tops-with-2-1-crore/articleshow/136907769.cms",
+      "src": "Economic Times",
+      "dom": "economictimes.indiatimes.com",
+      "ts": 1797815822000,
+      "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-124666,resizemode-75,msid-136907769/markets/stocks/news/nses-investor-base-crosses-14-crore-maharashtra-tops-with-2-1-crore.jpg",
+      "cat": "business",
+      "bullets": [
+        "Investors under 30 accounted for 37.6% of registered investors, while women made up 25.2% of individual investors.",
+        "The median investor age dropped from 38 in FY20 to 33, and NSE covered 99% of PIN codes across India.",
+        "Accounts exceeded 28 crore."
+      ],
+      "summary": "NSE&#x27;s registered investor base passed 14 crore by December 17, with younger and more geographically dispersed participation shaping the picture. Investors under 30 accounted for 37.6% of registered investors, while women made up 25.2% of individual investors. The median investor age dropped from 38 in FY20 to 33, and NSE covered 99% of PIN codes across India. Accounts exceeded 28…",
+      "fullText": "NSE&#x27;s registered investor base passed 14 crore by December 17, with younger and more geographically dispersed participation shaping the picture. Investors under 30 accounted for 37.6% of registered investors, while women made up 25.2% of individual investors. The median investor age dropped from 38 in FY20 to 33, and NSE covered 99% of PIN codes across India. Accounts exceeded 28 crore."
+    },
+    {
+      "id": "92cqlh",
+      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
+      "src": "Economic Times",
+      "dom": "economictimes.indiatimes.com",
+      "ts": 1797815127000,
+      "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-26306,resizemode-75,msid-136907714/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports.jpg",
+      "cat": "business",
+      "bullets": [
+        "Bloomberg earlier reported the listing could raise up to $1 billion, though the notice gave no further details and the company was unavailable for comment.",
+        "The business has 32 brands, over 1,300 employees and 20 production sites, amid recent legal and regulatory disputes."
+      ],
+      "summary": "Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice gave no further details and the company was unavailable for comment. The business has 32 brands, over 1,300 employees and 20 production sites, amid recent…",
+      "fullText": "Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice gave no further details and the company was unavailable for comment. The business has 32 brands, over 1,300 employees and 20 production sites, amid recent legal and regulatory disputes."
+    },
+    {
+      "id": "118jvfv",
+      "title": "Ex-MLA&#8217;s son found dead in five-star hotel room in Jaipur, woman who was with him held",
+      "url": "https://indianexpress.com/article/cities/jaipur/ex-mlas-son-found-dead-in-five-star-hotel-room-in-jaipur-woman-who-was-with-him-held-11014227/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797815116000,
+      "img": "https://images.indianexpress.com/2026/12/WhatsApp-Image-2026-12-21-at-01.40.41.jpeg",
+      "cat": "local",
+      "bullets": [
+        "“The accused then sat on him.",
+        "As Narayan was extremely weak due to the intoxication, he could not get up and may have died due to the pressure,” said an officer"
+      ],
+      "summary": "Police alleged that during a scuffle in the bathroom, the victim fell into the bathtub. “The accused then sat on him. As Narayan was extremely weak due to the intoxication, he could not get up and may have died due to the pressure,” said an officer",
+      "fullText": "Police alleged that during a scuffle in the bathroom, the victim fell into the bathtub. “The accused then sat on him. As Narayan was extremely weak due to the intoxication, he could not get up and may have died due to the pressure,” said an officer"
+    },
+    {
+      "id": "tata7e",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "src": "TechCrunch",
+      "dom": "techcrunch.com",
+      "ts": 1797814800000,
+      "img": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+      "cat": "tech",
+      "bullets": [],
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "fullText": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+    },
+    {
+      "id": "gk0zal",
+      "title": "Global Market Today: Asian stocks open higher following Wall Street gains",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms",
+      "src": "Economic Times",
+      "dom": "economictimes.indiatimes.com",
+      "ts": 1797814194000,
+      "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-242746,resizemode-75,msid-136907602/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains.jpg",
+      "cat": "business",
+      "bullets": [
+        "Investors mostly ignored proposed US export controls, though analysts warned that restrictions on chip sales to China could pressure stocks.",
+        "Brent crude remained above $90, while Treasury yields and the yen were steady.",
+        "Traders awaited US economic data as China signaled fiscal support and banks were expected to keep lending rates unchanged."
+      ],
+      "summary": "Asian equities climbed after Wall Street advanced, with positive artificial intelligence news lifting regional sentiment. Investors mostly ignored proposed US export controls, though analysts warned that restrictions on chip sales to China could pressure stocks. Brent crude remained above $90, while Treasury yields and the yen were steady. Traders awaited US economic data as China signaled fiscal support and banks…",
+      "fullText": "Asian equities climbed after Wall Street advanced, with positive artificial intelligence news lifting regional sentiment. Investors mostly ignored proposed US export controls, though analysts warned that restrictions on chip sales to China could pressure stocks. Brent crude remained above $90, while Treasury yields and the yen were steady. Traders awaited US economic data as China signaled fiscal support and banks were expected to keep lending rates unchanged."
+    },
+    {
+      "id": "noj4wu",
+      "title": "$23-million investment to advance healthcare AI and connect data from 160 Canadian hospitals",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOTZaTUdkeGdvNXdWRHl4TjE1NDFpQTg0T05NVGVIdDdYMUFMZ3hpSUtLX3d6cXNWcEdSQ1pxcXhWdmRWZUZYLUJxV2lIVm1BXzczeUFKVlItSjRXcnlJcldkWW9ucEt5Vi1Bc3NkNnZhcmlNZzRfcUxuRUVlTXhUN0NoeTRaaWh6RzVZUVV4dS1fT0o5cTBVZ3lTSXo4dkk2Wi1SRFNIVEdHSF9EU1hVRmV3Z2FXMGwzWGtVVnhn?oc=5",
+      "src": "www.hospitalnews.com",
+      "dom": "news.google.com",
+      "ts": 1797814152000,
+      "img": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Breaking health coverage reported by www.hospitalnews.com. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "qhrg46",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797813794000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
+      "cat": "business",
+      "bullets": [],
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "fullText": "From keeping labels intact to avoiding online scammers, experts share their tips."
+    },
+    {
+      "id": "1grshwo",
+      "title": "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY2lXNDd5MHFTTDV0ZTRnZnJ5WndocW8zbnNkaFg3RlhFc3VMNHc1TmpySUJOczIzOUtwczNNZWRSR0I1LUtkd1ZReVkzMEkyQ1RwSDRWNV9yZW5IQzRPcXkyekpmdndWbllpZWl1elMzZF9yNU55c3B2ajhLZndUN01uS00yQjBxZi04aGxEYzJzMWhzV1l1cWNnQkdPYmxqVmVEcnRJdVcxMzVTR2RSQnZkMTZSV2tCYUI5YW95N1ZObURkMGVNaDY4S0R6U29WMDVGT2dpLXN4UmQ1M1RTLW5lZkI1UzQ4QUNSMHlYcW1tY0d4UHctMkU3bUJGMHZYTmdFRHhFTQ?oc=5",
+      "src": "Cureus",
+      "dom": "news.google.com",
+      "ts": 1797813450000,
+      "img": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Breaking health coverage reported by Cureus. Tap Read for the full story.",
+      "fullText": ""
+    },
+    {
+      "id": "1ss1eff",
+      "title": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
+      "url": "https://www.thehindu.com/sport/cricket/gill-hints-at-test-bound-players-missing-zimbabwe-odis-for-australia-preparatory-camp-in-january/article71839197.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797812942000,
+      "img": "https://th-i.thgim.com/public/incoming/efigd8/article71839310.ece/alternates/LANDSCAPE_1200/20260426335L.jpg",
+      "cat": "sports",
+      "bullets": [],
+      "summary": "Speaking about Virat Kohli’s unbeaten 107 in the third ODI, Gill praised the former India captain’s ability to adapt his batting approach and control the chase.",
+      "fullText": "Speaking about Virat Kohli’s unbeaten 107 in the third ODI, Gill praised the former India captain’s ability to adapt his batting approach and control the chase."
+    },
+    {
+      "id": "1cyf3v8",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797812871000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
+      "cat": "business",
+      "bullets": [],
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "fullText": "Some think the new administration will be good for the economy, but others say it is too right wing."
+    },
+    {
+      "id": "15zxqji",
+      "title": "Can Anjali Labtech IPO deliver long-term growth for high-risk investors?",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-anjali-labtech-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136907247.cms",
+      "src": "Economic Times",
+      "dom": "economictimes.indiatimes.com",
+      "ts": 1797811599000,
+      "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-458416,resizemode-75,msid-136907247/markets/ipos/fpos/can-anjali-labtech-ipo-deliver-long-term-growth-for-high-risk-investors.jpg",
+      "cat": "business",
+      "bullets": [
+        "In March 2026, it held 36% of global and 41% of Indian market share by volume.",
+        "Net debt rose from ₹16.3 crore to ₹183.9 crore by June 2026.",
+        "The IPO plans ₹925 crore in fresh equity for debt repayment and capacity growth, while a ₹175 crore sale cuts promoter ownership to 87.4%, amid falling prices."
+      ],
+      "summary": "Anjali Labtech’s revenue and profit increased from FY24 to FY26 as it expanded output. In March 2026, it held 36% of global and 41% of Indian market share by volume. Net debt rose from ₹16.3 crore to ₹183.9 crore by June 2026. The IPO plans ₹925 crore in fresh equity for debt repayment and capacity growth, while a ₹175 crore…",
+      "fullText": "Anjali Labtech’s revenue and profit increased from FY24 to FY26 as it expanded output. In March 2026, it held 36% of global and 41% of Indian market share by volume. Net debt rose from ₹16.3 crore to ₹183.9 crore by June 2026. The IPO plans ₹925 crore in fresh equity for debt repayment and capacity growth, while a ₹175 crore sale cuts promoter ownership to 87.4%, amid falling prices."
+    },
+    {
+      "id": "1rjblof",
+      "title": "Cocaine addiction recovery like 'wakening from the dead'",
+      "url": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797811206000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87ae/live/45ce8130-fa38-11f1-9bf3-3358e77b22d3.jpg",
+      "cat": "health",
+      "bullets": [],
+      "summary": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
+      "fullText": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok."
     },
     {
       "id": "7z8qkr",
@@ -54,206 +1086,6 @@
       "bullets": [],
       "summary": "Breaking health coverage reported by News-Medical. Tap Read for the full story.",
       "fullText": ""
-    },
-    {
-      "id": "1g3a071",
-      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797809466000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9JG4P8__v1__MidRes__UruguayBrazilMujicaAward-1797805007.jpg?resize=1200%2C630",
-      "cat": "world",
-      "bullets": [],
-      "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
-      "fullText": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers."
-    },
-    {
-      "id": "10qpu85",
-      "title": "US-Iran War Live Updates: Tehran’s navy says oil tanker struck naval mine in Strait of Hormuz",
-      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-oil-tanker-struck-strait-of-hormuz-shipping-crisis-india-crude-prices-today-11014262/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797809441000,
-      "img": "https://images.indianexpress.com/2026/12/US_5f634d.jpg",
-      "cat": "top",
-      "bullets": [
-        "Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India."
-      ],
-      "summary": "US-Iran War News Today Live Updates: Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India.",
-      "fullText": "US-Iran War News Today Live Updates: Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India."
-    },
-    {
-      "id": "12lvezg",
-      "title": "New York Cinema Hilariously Re-Creates &#8216;Avengers: Doomsday&#8217; Post-Credits Scene After Disney Draws Backlash From Moviegoers",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
-      "src": "The Hollywood Reporter",
-      "dom": "hollywoodreporter.com",
-      "ts": 1797809207000,
-      "img": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
-      "cat": "entertainment",
-      "bullets": [],
-      "summary": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.",
-      "fullText": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative."
-    },
-    {
-      "id": "p5q28a",
-      "title": "Experts worried by easy access to weight-loss drugs",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFBCTFc2RGI3Wlo5MzNUaVZhaUVYLTdJY2ZSbEI1WUNQd3p1c0xHMGhpVi04LVR3dnJ0LUxGaDVMUXZwY3pqNVVUdVhJeUNLZFJocnNPbmtHVzBrRlF2RDJZdFE0TkZjblI1RTlxX3l1bE83YzFPRF9pb1dEbW9fTg?oc=5",
-      "src": "China Daily Global Edition",
-      "dom": "news.google.com",
-      "ts": 1797808651000,
-      "img": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "health",
-      "bullets": [],
-      "summary": "Breaking health coverage reported by China Daily Global Edition. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "16s6pqn",
-      "title": "Karnataka reviews preparations for Aero India 2027 to ensure seamless experience",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWlmcnRvU2FKLXZKVGJzZV9XS3FueUdSbktYSVlnVU14aURYRXk0SnpGc0hTOWxmU01xNW5KUTF6NWpWX1oxZVRWV0VoYXE5SzhTOUtEX0Q2eUNGMHBCVWlpTjQ0WVFNQktHSWYxR0U5ZjZNMDFDTGo2WEI0QTRYdTJ4XzNlTklSYWY5OGdNYXdtSnJJZGZmMWF2UWxVR0JrTnRvdDZJQ1lBU2FrQkp4djJfczkzZVhsVHFzXzZ2VmZ1eXNYZWttc1poMHpDN0J5dDlyMjBKRzFDY0U?oc=5",
-      "src": "Deccan Herald",
-      "dom": "news.google.com",
-      "ts": 1797808015000,
-      "img": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "india",
-      "bullets": [],
-      "summary": "Breaking India coverage reported by Deccan Herald. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "falwxy",
-      "title": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
-      "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/",
-      "src": "Variety",
-      "dom": "variety.com",
-      "ts": 1797807728000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2305196695.jpg",
-      "cat": "entertainment",
-      "bullets": [
-        "The incident happened on the first day of what she described as her “dream honeymoon” with her husband Keely Watson.",
-        "“I attempted to descend from the primary suite on [&#8230;]"
-      ],
-      "summary": "&#8220;Real Housewives of Beverly Hills&#8221; cast member Bozoma Saint John was hospitalized after falling three stories onto concrete, the reality star announced via Instagram on Sunday. The incident happened on the first day of what she described as her “dream honeymoon” with her husband Keely Watson. “I attempted to descend from the primary suite on [&#8230;]",
-      "fullText": "&#8220;Real Housewives of Beverly Hills&#8221; cast member Bozoma Saint John was hospitalized after falling three stories onto concrete, the reality star announced via Instagram on Sunday. The incident happened on the first day of what she described as her “dream honeymoon” with her husband Keely Watson. “I attempted to descend from the primary suite on [&#8230;]"
-    },
-    {
-      "id": "r9aa6y",
-      "title": "Slow Horses actor calls for better dementia support",
-      "url": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
-      "src": "BBC News",
-      "dom": "bbc.co.uk",
-      "ts": 1797806223000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg",
-      "cat": "health",
-      "bullets": [],
-      "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
-      "fullText": "Sir Jonathan Pryce has called for more support for families and people living with dementia."
-    },
-    {
-      "id": "1nxvw2s",
-      "title": "With eyes on IAF’s 60-jet MTA deal, Lockheed offers to build 2nd production line of Super Hercules in Ind",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMElncC1jd2RZdlJhWGd3Y25ybDZRMmRuRlpBYXFjcGNrZW9RWVVfaUpvVVZXdkFydlloVTh5eHJXRzNseUFfeHZVbExMMjFDMHRYcC1EUE9yUjJKdXU4NGZUOUluYUNfaF9aT1dEUTllZWVETno5aXZtSGloajdaczVXbk93OG9aTGlTTlAzNUh6Rm5XRUdONGp6X1lGSmpEaVl1WlRTblJVbFJWanctQXhub0NsNFIwc0c2RkV6NUdTWmxXUWtPamV3N182QdIB0wFBVV95cUxORFlhN3dEb2V4RHA0Zzk4d09IWjk2MjlxdHdzS2NvWm9VX3R1akRxNERFc0dmdFhZQ1NpYWoxd0l4Q0IzRF83bElOXzFURXVzWmhrbWFPOU1wTDRCc215c3VLTlN6aEFPMVNaMEdxMjF5YW9DTExNSVh1ajg3SW5TSFVySjRvRVlBellaSlhHMkE1N0JXel8xVDBnb19US3JPMmN6Wm9oVHhZbXRqckVmU3R0TkhLNTVONHl0OXlRV3ppVDhkbGpmdzRFbXRzR0RDck4w?oc=5",
-      "src": "The Times of India",
-      "dom": "news.google.com",
-      "ts": 1797805740000,
-      "img": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "india",
-      "bullets": [],
-      "summary": "Breaking India coverage reported by The Times of India. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "1mwqz71",
-      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797805738000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b283737f06f-1797797687.jpg?resize=1920%2C1440",
-      "cat": "world",
-      "bullets": [],
-      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
-      "fullText": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal."
-    },
-    {
-      "id": "1iova0k",
-      "title": "Trade pacts opening doors to opportunities, Congress stalled India growth: PM Modi",
-      "url": "https://indianexpress.com/article/india/trade-pacts-opening-doors-to-opportunities-congress-stalled-india-growth-pm-modi-11014247/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797805162000,
-      "img": "https://images.indianexpress.com/2026/12/P1-Modi-2col.jpg",
-      "cat": "top",
-      "bullets": [],
-      "summary": "modi Says deals will unlock nearly half of the global economy for India",
-      "fullText": "modi Says deals will unlock nearly half of the global economy for India"
-    },
-    {
-      "id": "1nlzuce",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "src": "BBC News",
-      "dom": "bbc.co.uk",
-      "ts": 1797805155000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-      "cat": "world",
-      "bullets": [],
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "fullText": "Services across the bridge have been suspended as officials inspect the structure for damage."
-    },
-    {
-      "id": "1fwta9",
-      "title": "&#8216;RHOBH&#8217; Star Bozoma Saint John Airlifted to Hospital After &#8220;Devastating&#8217; Fall During Honeymoon",
-      "url": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/",
-      "src": "The Hollywood Reporter",
-      "dom": "hollywoodreporter.com",
-      "ts": 1797804881000,
-      "img": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Bozoma-Saint-John-getty-H-2026.png?w=1296&#038;h=730&#038;crop=1",
-      "cat": "entertainment",
-      "bullets": [],
-      "summary": "\"Every doctor and nurse has said that it&#039;s a miracle I survived the fall at all,\" she said on social media.",
-      "fullText": "\"Every doctor and nurse has said that it&#039;s a miracle I survived the fall at all,\" she said on social media."
-    },
-    {
-      "id": "1olicnm",
-      "title": "Heart Disease Prevention Starts Earlier: Clarifying New ACC/AHA Guideline",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWd4RmJ1cVJnb1ZLXzdKOVdHSW5kWEdWYThmMXFtM1pJQmZsQTNXRWlPSG1ZVEQySUlrUHVwbUc3UXROVjNCRy1mMnZpbnRuV3RFT1QtcFVJWm12d1BMSTVleDl0MlBUWW5peEc3eXN0SUNJNlVUV2pkQ3NlY19hbWg4VTFoQjJBdkEtZFlWWWZBanp5UV9KdEo3UXd2cDd0cWJaNDB6dXZwaDZsUUlkd3ZfenBhRmZ0QjR4aTl2ejA2SjlLYlE?oc=5",
-      "src": "Baptist Health",
-      "dom": "news.google.com",
-      "ts": 1797804637000,
-      "img": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "health",
-      "bullets": [],
-      "summary": "Breaking health coverage reported by Baptist Health. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "si6840",
-      "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
-      "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
-      "src": "BBC News",
-      "dom": "bbc.co.uk",
-      "ts": 1797804192000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9384/live/c1ad3c90-fad5-11f1-b462-6bbda1ac84cb.jpg",
-      "cat": "entertainment",
-      "bullets": [],
-      "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
-      "fullText": "Sir Jonathan Pryce has called for more support for families and people living with dementia."
-    },
-    {
-      "id": "1ss1eff",
-      "title": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
-      "url": "https://www.thehindu.com/sport/cricket/gill-hints-at-test-bound-players-missing-zimbabwe-odis-for-australia-preparatory-camp-in-january/article71839197.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797803743000,
-      "img": "https://th-i.thgim.com/public/incoming/efigd8/article71839310.ece/alternates/LANDSCAPE_1200/20260426335L.jpg",
-      "cat": "sports",
-      "bullets": [],
-      "summary": "Speaking about Virat Kohli’s unbeaten 107 in the third ODI, Gill praised the former India captain’s ability to adapt his batting approach and control the chase.",
-      "fullText": "Speaking about Virat Kohli’s unbeaten 107 in the third ODI, Gill praised the former India captain’s ability to adapt his batting approach and control the chase."
     },
     {
       "id": "o9w3bz",
@@ -282,21 +1114,6 @@
       "fullText": "\"If it replaces human creativity, then there&#039;s a problem.\""
     },
     {
-      "id": "mswv8m",
-      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
-      "src": "Variety",
-      "dom": "variety.com",
-      "ts": 1797803222000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
-      "cat": "entertainment",
-      "bullets": [
-        "In a recent interview with BBC Radio 1, Sebastian Stan, who plays the [&#8230;]"
-      ],
-      "summary": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a recent interview with BBC Radio 1, Sebastian Stan, who plays the [&#8230;]",
-      "fullText": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a recent interview with BBC Radio 1, Sebastian Stan, who plays the [&#8230;]"
-    },
-    {
       "id": "qvv9aj",
       "title": "India backed in-form spinners after finding Newlands pitch dry: Shafali",
       "url": "https://www.thehindu.com/sport/cricket/india-backed-in-form-spinners-after-finding-newlands-pitch-dry-shafali/article71839196.ece",
@@ -308,32 +1125,6 @@
       "bullets": [],
       "summary": "Powered by a commanding batting display on Saturday, India piled up a mammoth 366 for five",
       "fullText": "Powered by a commanding batting display on Saturday, India piled up a mammoth 366 for five"
-    },
-    {
-      "id": "13lnwom",
-      "title": "What will the end of the UN mission in Lebanon mean?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797801415000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799997.jpg?resize=1920%2C1080&quality=80",
-      "cat": "world",
-      "bullets": [],
-      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-      "fullText": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended."
-    },
-    {
-      "id": "bts1i0",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "src": "BBC News",
-      "dom": "bbc.co.uk",
-      "ts": 1797800774000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
-      "cat": "top",
-      "bullets": [],
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "fullText": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
     },
     {
       "id": "8zf48a",
@@ -375,32 +1166,6 @@
       "fullText": "The House could take up the bill on Monday."
     },
     {
-      "id": "1jpfly3",
-      "title": "Are 'Elf' and 'The Grinch' Giving You Fatigue? Watch These Alternative Christmas Movies Instead",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVm9IOEx4NmlRQ0JsZnZmanMtaUU5QTN2eFZCSVNCZW5LQWpmMm1ndlQ1OGFLTlBhbkRqMGtMZ2hTTzRxTEZueU5GRDFsTVgxNjdwQnVxYmJQMTJqRlNCdW1HbU56RDJscVVKbDYySFNTRzhaeV9uNkVVb0t6cDl5aldiaTF1NUgzSTB6dEdmVXM?oc=5",
-      "src": "CNET",
-      "dom": "news.google.com",
-      "ts": 1797800413000,
-      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "entertainment",
-      "bullets": [],
-      "summary": "Breaking entertainment coverage reported by CNET. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "1p9c3m3",
-      "title": "Why &#8216;Marshals&#8217; Star Brecken Merrill Says It Doesn&#8217;t Feel Like He&#8217;s Playing Tate Dutton Anymore: &#8220;I Just Play Myself&#8221;",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/marshals-brecken-merrill-doesnt-feel-playing-tate-dutton-1236780997/",
-      "src": "The Hollywood Reporter",
-      "dom": "hollywoodreporter.com",
-      "ts": 1797800218000,
-      "img": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Brecken-Merrill-marshals-publicity-H-2026.png?w=1296&#038;h=730&#038;crop=1",
-      "cat": "entertainment",
-      "bullets": [],
-      "summary": "The 18-year-old has been playing Luke Grimes&#039; onscreen son since the first season of &#039;Yellowstone&#039; in 2018.",
-      "fullText": "The 18-year-old has been playing Luke Grimes&#039; onscreen son since the first season of &#039;Yellowstone&#039; in 2018."
-    },
-    {
       "id": "1ixd5td",
       "title": "Nikhat edges Preeti in gold medal bout",
       "url": "https://www.thehindu.com/sport/nikhat-edges-preeti-in-gold-medal-bout/article71838081.ece",
@@ -412,19 +1177,6 @@
       "bullets": [],
       "summary": "In the 51 kg final, reigning 48 kg World champion Minakshi Hooda managed to beat Commonwealth Games gold medallist Sakshi Chaudhary 3-2 in an even tighter affair",
       "fullText": "In the 51 kg final, reigning 48 kg World champion Minakshi Hooda managed to beat Commonwealth Games gold medallist Sakshi Chaudhary 3-2 in an even tighter affair"
-    },
-    {
-      "id": "ea9efz",
-      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797799628000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799606.jpg?resize=1620%2C1080&quality=80",
-      "cat": "world",
-      "bullets": [],
-      "summary": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
-      "fullText": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass."
     },
     {
       "id": "ez2eph",
@@ -442,198 +1194,17 @@
       "fullText": "Churchill Brothers made a positive start and took the lead in the 23rd minute through Bogdan Mandic. The forward found the back of the net with a well-placed effort to give the visitors the advantage and put SC Delhi on the back foot"
     },
     {
-      "id": "s52xrq",
-      "title": "'Dunesday' movie battle sets Hollywood record",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+      "id": "cazrvl",
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
       "src": "Reuters",
       "dom": "news.google.com",
-      "ts": 1797799338000,
-      "img": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "world",
+      "ts": 1797797470000,
+      "img": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "tech",
       "bullets": [],
-      "summary": "Breaking world coverage reported by Reuters. Tap Read for the full story.",
+      "summary": "Breaking tech coverage reported by Reuters. Tap Read for the full story.",
       "fullText": ""
-    },
-    {
-      "id": "n0qc8c",
-      "title": "Local New York governments sue Trump over Lake Ontario name change",
-      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797799202000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/08/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1787922176.jpg?resize=1920%2C1440",
-      "cat": "world",
-      "bullets": [],
-      "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-      "fullText": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century."
-    },
-    {
-      "id": "17rdvpa",
-      "title": "Olivia Rodrigo&#8217;s &#8216;You Seem Pretty Sad for a Girl So in Love&#8217; Becomes Longest-Running No. 1 Album of 2026",
-      "url": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
-      "src": "Variety",
-      "dom": "variety.com",
-      "ts": 1797798993000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/GF2_0338.jpg",
-      "cat": "entertainment",
-      "bullets": [
-        "1 on the Billboard 200 as &#8220;You Seem Pretty Sad for a Girl So in Love&#8221; spends a sixth week atop the chart.",
-        "The pop singer&#8217;s third album, which was released in June, rises from No.",
-        "3 to the chart summit with 80,000 equivalent album units."
-      ],
-      "summary": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as &#8220;You Seem Pretty Sad for a Girl So in Love&#8221; spends a sixth week atop the chart. The pop singer&#8217;s third album, which was released in June, rises from No. 3 to the chart summit with 80,000 equivalent album units. With its sixth week [&#8230;]",
-      "fullText": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as &#8220;You Seem Pretty Sad for a Girl So in Love&#8221; spends a sixth week atop the chart. The pop singer&#8217;s third album, which was released in June, rises from No. 3 to the chart summit with 80,000 equivalent album units. With its sixth week [&#8230;]"
-    },
-    {
-      "id": "asln9z",
-      "title": "'The Odyssey' and 'Widow's Bay' Lead the 2026 Screen Awards Film, Television, and Anime Nominations",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jMGl1YW1lWnFtWTgtVUVUa1VyS0ZlVXJlSWtVOW5xLTVtQThPdVRFaks1S0RydDEyby02dzZTeXZWcnVsSW5NXzZQSlNpSkNUQkVscDJCdDJTRGJZYkRvM1ZBbzBKalE?oc=5",
-      "src": "IMDb",
-      "dom": "news.google.com",
-      "ts": 1797798401000,
-      "img": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "entertainment",
-      "bullets": [],
-      "summary": "Breaking entertainment coverage reported by IMDb. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "rn9ee3",
-      "title": "&#8216;Avengers: Doomsday&#8217; Box Office: All the Records Smashed in Opening Weekend",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
-      "src": "Variety",
-      "dom": "variety.com",
-      "ts": 1797798132000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_0c52dc.jpg",
-      "cat": "entertainment",
-      "bullets": [
-        "&#8220;Avengers: Doomsday&#8221; has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas.",
-        "Those are truly dizzying ticket sales.",
-        "Demand for &#8220;Avengers: Doomsday,&#8221; the 39th installment in the Marvel Cinematic Universe, hit the stratosphere because most [&#8230;]"
-      ],
-      "summary": "Marvel is once again flexing its box office dominance. &#8220;Avengers: Doomsday&#8221; has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand for &#8220;Avengers: Doomsday,&#8221; the 39th installment in the Marvel Cinematic Universe, hit the stratosphere because most [&#8230;]",
-      "fullText": "Marvel is once again flexing its box office dominance. &#8220;Avengers: Doomsday&#8221; has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand for &#8220;Avengers: Doomsday,&#8221; the 39th installment in the Marvel Cinematic Universe, hit the stratosphere because most [&#8230;]"
-    },
-    {
-      "id": "nh1gut",
-      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797797948000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1920%2C1440",
-      "cat": "world",
-      "bullets": [],
-      "summary": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-      "fullText": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures."
-    },
-    {
-      "id": "1nimspn",
-      "title": "Denis Villeneuve Says He Doesn&#8217;t &#8220;Judge Filmmakers&#8221; Using AI, But Didn&#8217;t Use Technology in &#8216;Dune&#8217; Films",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/",
-      "src": "The Hollywood Reporter",
-      "dom": "hollywoodreporter.com",
-      "ts": 1797797896000,
-      "img": "https://www.hollywoodreporter.com/wp-content/uploads/2026/07/GettyImages-2187927257.jpg?crop=0px%2C88px%2C3744px%2C2095px&#038;resize=1440%2C810",
-      "cat": "entertainment",
-      "bullets": [
-        "But if it replaces human creativity, then there’s a problem,\" the filmmaker said."
-      ],
-      "summary": "\"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem,\" the filmmaker said.",
-      "fullText": "\"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem,\" the filmmaker said."
-    },
-    {
-      "id": "11bkysi",
-      "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
-      "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
-      "src": "Variety",
-      "dom": "variety.com",
-      "ts": 1797797839000,
-      "img": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg",
-      "cat": "entertainment",
-      "bullets": [
-        "“Hey, I want to say one thing,” Chalamet said [&#8230;]"
-      ],
-      "summary": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final “Saturday Night Live” episode of the year. “Hey, I want to say one thing,” Chalamet said [&#8230;]",
-      "fullText": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final “Saturday Night Live” episode of the year. “Hey, I want to say one thing,” Chalamet said [&#8230;]"
-    },
-    {
-      "id": "temw3w",
-      "title": "Indian-origin researcher quits Google, warns of ‘AI Chernobyl’",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlhDSGZfZHltdEhDZE9jSUV1MHNFV29NQm5NbnZteWVmSWU0bFdCdUpiNnRBdFlrTk1FQzlxTEFWOHBDdU9kX3dfQjlOcG45MURJQkI5N2poeG5XT09WU3dqN3ZfdDRnVXhHSFVrOHhvc2U4Tk9rMnQtSl9sSUktb0U3Z0Z3RGM1c3ZWazZZOENqNlFQR1VCM0xMb2IwN1RLeUFvN3FDUDhCN1RBTUcyc293cjZGbmVlVFpWbE9CUVBzYkNNYW5lNzVn0gHPAUFVX3lxTE9ldDZsRmFvT3RkR3UtV2xEN0RLc19jZFhBa0pDcjk2TklTZVhoX1c0NHU1T0YyZnlrOTFWbS00RVR5UkNiOXdvMW96RVNpemR3Ym5Pc0Z0akYyQkt5MUFxTDJIYkdLV0VBRjFGQnNsSlhZZXlNdW95UTM2R3RIMzNEMjREdncxM2NLM2RwRW1lYkhDOWlkN1pBUTBRbGVBcjltMVpVcmg3X2lIQTFyWHZyMEhIcUNTcVZ6RExfb2hTYWhWS0Uya25kOUZmUmtMNA?oc=5",
-      "src": "The Times of India",
-      "dom": "news.google.com",
-      "ts": 1797797760000,
-      "img": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "india",
-      "bullets": [],
-      "summary": "Breaking India coverage reported by The Times of India. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "4r4gb1",
-      "title": "Washout forecast for winter, and it’s frosty in opposition camp",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGtUUXlXTkVVeDA0X0hreDVfVFp2Y1FjenBKWW1GWUI3RllBYXFXNUpydkE0WDRPVDFvZFVQNElOb0pRRFA3UXFJczFvdjE3ZW1UNTRlR2xQX2VJbkNIejB0eGI5WFdDc182VjlhYWpyM0NiV0pSZGxxNDNIVnd0S0F4ajJhRkVQM1c1c3hjYWJSTFNBcHZxZDdTSVRPeklpVUQ2SXZicnZCTThlc1laZWw2Ymd2elRmSWNSNGtMcEVWLUsyZm9NN9IBzgFBVV95cUxQY0FMX0g4ZkVkSkE5QzYwWjZvVXRueUFOSDdTVS1USkVCSk1xTHpCaV9CQWgzRk95bWJ4MWZOenRzVE5PZGZLUXhGencyRnJDelNzMXd1bHExcGUzNGtPVmxlLWh0cTFIR3p6MmpnSlNjRFNjaHJkaUNQWENraER4SXlhV3l6eTc4TWstQ3BQU1dZaVkzSzJZT01ZTHVJblNTX3RiemNNakNjTnlhSV9mVTJSSjU5Y0E3M2FLSU14cVFRSmp0QUlOSzJXT3ZWUQ?oc=5",
-      "src": "The Times of India",
-      "dom": "news.google.com",
-      "ts": 1797797280000,
-      "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "india",
-      "bullets": [],
-      "summary": "Breaking India coverage reported by The Times of India. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "juuogy",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "src": "BBC News",
-      "dom": "bbc.co.uk",
-      "ts": 1797797113000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
-      "cat": "top",
-      "bullets": [],
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "fullText": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
-    },
-    {
-      "id": "1jog8ic",
-      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797796883000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b282334-1797792564.jpg?resize=1920%2C1440",
-      "cat": "world",
-      "bullets": [],
-      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-      "fullText": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month."
-    },
-    {
-      "id": "1de3rqu",
-      "title": "AMPRS develops plant-based mosquito-repellent cream",
-      "url": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797796538000,
-      "img": "https://th-i.thgim.com/public/incoming/xz37xn/article71839192.ece/alternates/LANDSCAPE_1200/iStock-1212178707.jpg",
-      "cat": "india",
-      "bullets": [],
-      "summary": "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours",
-      "fullText": "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours"
-    },
-    {
-      "id": "g3jlyn",
-      "title": "Haryana Congress holds women’s empowerment, leadership training camp",
-      "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797795938000,
-      "img": "https://th-i.thgim.com/public/incoming/kmpz28/article71839190.ece/alternates/LANDSCAPE_1200/IMG_TH_-_UAPA_PUDR_MEETI_2_1_5B98NM9V.jpg",
-      "cat": "india",
-      "bullets": [],
-      "summary": "The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign",
-      "fullText": "The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign"
     },
     {
       "id": "xqfwmi",
@@ -649,19 +1220,6 @@
       "fullText": "Five initiatives, including AI-enabled mock interviews and upgraded employment portal, to be rolled out from February; first-year expenditure pegged at ₹20.1 crore."
     },
     {
-      "id": "1g1hipp",
-      "title": "A trade deal for turbulent times",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeXBVbFFHZ1JGY2drY3A5dnc1SjJ3aTBqTHI3dGhuUzVoaG5NVXAtNDVGN05BNTNHR3U5dGpOenB0MGxZT0Q2Tko4VEV0eDNKaUNkVTh3VWRBcHNKYzZWOXhCVHMydFoxdWVIS1pIekUzOEpVQy00bm9RQWFweU9SNVQwbzFTLThDY01EdERyaEk?oc=5",
-      "src": "Deccan Herald",
-      "dom": "news.google.com",
-      "ts": 1797795582000,
-      "img": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "india",
-      "bullets": [],
-      "summary": "Breaking India coverage reported by Deccan Herald. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
       "id": "ob5a7w",
       "title": "Cochin Carnival celebrations kick off",
       "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
@@ -669,64 +1227,23 @@
       "dom": "thehindu.com",
       "ts": 1797795337000,
       "img": "https://th-i.thgim.com/public/incoming/qcw8y3/article71839079.ece/alternates/LANDSCAPE_1200/New_Year03.JPG",
-      "cat": "india",
+      "cat": "local",
       "bullets": [],
       "summary": "Cochin Carnival kicks off in Kochi with flag-hoisting, cultural performances, and New Year celebrations led by MLA Shiyas.",
       "fullText": "Cochin Carnival kicks off in Kochi with flag-hoisting, cultural performances, and New Year celebrations led by MLA Shiyas."
     },
     {
-      "id": "ushj6j",
-      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-      "src": "Al Jazeera",
-      "dom": "aljazeera.com",
-      "ts": 1797795177000,
-      "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797795156.jpg?resize=1920%2C1080&quality=80",
-      "cat": "world",
-      "bullets": [],
-      "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
-      "fullText": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded."
-    },
-    {
-      "id": "cean3w",
-      "title": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+      "id": "qc063u",
+      "title": "Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi beachfront",
+      "url": "https://www.thehindu.com/news/national/kerala/tourism-stakeholders-flag-delay-in-renovating-chinese-fishing-nets-on-fort-kochi-beachfront/article71838638.ece",
       "src": "The Hindu",
       "dom": "thehindu.com",
-      "ts": 1797794525000,
-      "img": "https://th-i.thgim.com/public/incoming/jhnpam/article71838579.ece/alternates/LANDSCAPE_1200/IMG_SANJAY_GUBBI_2_1_HLBPDMGF.jpg",
-      "cat": "india",
-      "bullets": [
-        "Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present location."
-      ],
-      "summary": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present location.",
-      "fullText": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present location."
-    },
-    {
-      "id": "pnxckx",
-      "title": "Govt explores desi operating system for smartphones, PCs",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFh0THhTTVlQYkl1bXZFRTBLZV9QMXFzUEpiUi0xY2tnWWhqQ05yLU5MRWdhak9TQ1I1YW9FaFFrTjVvbTRtN3MyekI2V3NtdnJSMmttYXFRNk5WbGFTT2hvakRTdy1YZlh6bDdVeVN1ZmFsZTNzTHQwMkZzLUdYQjFadjhBT2VPSkpDX3hwSzJ1U1NHTnRUVVpEdjdtbG9wY0lfZkJFVDBqLXROM1lyXzBQLVI3T2RsM2lranJsOVpMOWIzbG9kWl9iV3NvQ3VkZURGM01YeEvSAd4BQVVfeXFMUG51ejhpeVRubjRKRzh0WDk3aE5FMG1lR3J1TjM4aUNQbzJISThTTzlYT1I0RGJIVXExSFRGcWpGOXF2aHZGc1RpamRNMTQxTTYyYzMzcmdNOURfM1o1aExZUmpKblhLUEJaNnhkN0l6QkFUZjYyMmZuVkF4d0Q4Ym9Hb21LcVZfSHZuNXJzU2U3MnlhNVdVWXJlRVhGT2RPWE9mTm9kVmpYQjlzcjZ5TFVmUThiaTNrZ0FLV0RYS1lpeGFLNzlTdmNFRXNiRENNRF9yYUlzd1B5TFdMT1hR?oc=5",
-      "src": "The Times of India",
-      "dom": "news.google.com",
-      "ts": 1797794100000,
-      "img": "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "india",
+      "ts": 1797795337000,
+      "img": "https://th-i.thgim.com/public/incoming/3fsqol/article71838954.ece/alternates/LANDSCAPE_1200/Standalone_4colGPKGUDABQ.3.jpg.jpg",
+      "cat": "local",
       "bullets": [],
-      "summary": "Breaking India coverage reported by The Times of India. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "1pg268w",
-      "title": "Briefings against King over Lords plan must stop, says No 10",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-      "src": "BBC News",
-      "dom": "bbc.co.uk",
-      "ts": 1797793729000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
-      "cat": "top",
-      "bullets": [],
-      "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-      "fullText": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+      "summary": "Garbage and debris occupy much of Fort Kochi beachfront as the peak tourist season sets in",
+      "fullText": "Garbage and debris occupy much of Fort Kochi beachfront as the peak tourist season sets in"
     },
     {
       "id": "11mcbmx",
@@ -740,47 +1257,6 @@
       "bullets": [],
       "summary": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
       "fullText": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision"
-    },
-    {
-      "id": "1wx5klv",
-      "title": "Bigg Boss 20 winner is Yung DSA; Qazi Touqeer is runner-up",
-      "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-yung-dsa-qazi-touqeer-is-runner-up-11013348/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797793462000,
-      "img": "https://images.indianexpress.com/2026/12/yung-dsa-wins-bigg-boss-20-1.jpeg",
-      "cat": "top",
-      "bullets": [
-        "Here’s how the grand finale unfolded and what the winner took home."
-      ],
-      "summary": "Bigg Boss 20 Winner Name: Yung DSA won Bigg Boss Season 20, with Qazi Touqeer finishing as runner-up. Here’s how the grand finale unfolded and what the winner took home.",
-      "fullText": "Bigg Boss 20 Winner Name: Yung DSA won Bigg Boss Season 20, with Qazi Touqeer finishing as runner-up. Here’s how the grand finale unfolded and what the winner took home."
-    },
-    {
-      "id": "txq2a4",
-      "title": "Tourist vehicle skids in J&K's Sonamarg injuring 21; one critical",
-      "url": "https://www.hindustantimes.com/india-news/tourist-vehicle-skids-in-j-ks-sonamarg-injuring-21-one-critical-101797792696514.html",
-      "src": "Hindustan Times",
-      "dom": "hindustantimes.com",
-      "ts": 1797793107000,
-      "img": "https://www.hindustantimes.com/ht-img/img/2026/12/20/1600x900/logo/ANI-20261220319-0_1797792750221_6oUu_1797792758677_qYHH_7301defd-d534-482f-a573-13ca0eefe1e7_OBcx.jpg",
-      "cat": "india",
-      "bullets": [],
-      "summary": "At least 21 people, including tourists from Kerala and Tamil Nadu, were injured after a vehicle skidded off the road in Sonamarg, Jammu and Kashmir.",
-      "fullText": "At least 21 people, including tourists from Kerala and Tamil Nadu, were injured after a vehicle skidded off the road in Sonamarg, Jammu and Kashmir."
-    },
-    {
-      "id": "aidvky",
-      "title": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797792938000,
-      "img": "https://th-i.thgim.com/public/incoming/thx0ha/article71838822.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-08-03%20at%2019.08.02%201A.JPEG",
-      "cat": "india",
-      "bullets": [],
-      "summary": "The government is also expected to reiterate its support for women’s reservation while articulating its concerns about the delimitation exercise and its possible impact on southern States.",
-      "fullText": "The government is also expected to reiterate its support for women’s reservation while articulating its concerns about the delimitation exercise and its possible impact on southern States."
     },
     {
       "id": "mwef1v",
@@ -809,198 +1285,6 @@
       "fullText": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide"
     },
     {
-      "id": "ly6lnf",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "src": "BBC News",
-      "dom": "bbc.co.uk",
-      "ts": 1797790830000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg",
-      "cat": "science",
-      "bullets": [],
-      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "fullText": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US."
-    },
-    {
-      "id": "19hmpkj",
-      "title": "Punjab Police Bust Terror Modules, Arrest 25 Operatives In 50-Day Crackdown",
-      "url": "https://www.ndtv.com/india-news/punjab-police-bust-terror-modules-arrest-25-operatives-in-50-day-crackdown-12491641#publisher=newsstand",
-      "src": "NDTV",
-      "dom": "ndtv.com",
-      "ts": 1797790785000,
-      "img": "https://c.ndtvimg.com/2026-12/uqavfl1v8_police_625x300_20_December_26.jpeg",
-      "cat": "top",
-      "bullets": [],
-      "summary": "An emerging and particularly worrying trend, according to the police chief, was the use of juveniles by foreign-based handlers to carry out subversive activities.",
-      "fullText": "An emerging and particularly worrying trend, according to the police chief, was the use of juveniles by foreign-based handlers to carry out subversive activities."
-    },
-    {
-      "id": "8d2skc",
-      "title": "At BJP National Executive, Focus On Winning Formula For Next Year's Polls",
-      "url": "https://www.ndtv.com/india-news/at-bjp-national-executive-focus-on-winning-formula-for-next-years-polls-12491634#publisher=newsstand",
-      "src": "NDTV",
-      "dom": "ndtv.com",
-      "ts": 1797790555000,
-      "img": "https://c.ndtvimg.com/2026-12/zze7998nw_bjp-national-executive_625x300_20_December_26.jpeg",
-      "cat": "top",
-      "bullets": [],
-      "summary": "The fresh enthusiasm marks a shift from the past few months, during which the BJP had faced pressure following movements led by 'Gen Z'.",
-      "fullText": "The fresh enthusiasm marks a shift from the past few months, during which the BJP had faced pressure following movements led by 'Gen Z'."
-    },
-    {
-      "id": "xwwbsw",
-      "title": "Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinayamu released",
-      "url": "https://www.thehindu.com/news/cities/chennai/book-with-translation-of-melattur-bhagavatha-melas-dance-drama-parvathi-parinayamu-released/article71838886.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797790356000,
-      "img": "https://www.thehindu.com/theme/images/og-image.png",
-      "cat": "local",
-      "bullets": [],
-      "summary": "New translation release of Parvathi Parinayamu, Melattur Bhagavata Mela’s dance drama, with revived manuscripts and Sanskrit-Telugu translation.",
-      "fullText": "New translation release of Parvathi Parinayamu, Melattur Bhagavata Mela’s dance drama, with revived manuscripts and Sanskrit-Telugu translation."
-    },
-    {
-      "id": "loq05q",
-      "title": "West Bengal mine explosion updates: Compensation to be disbursed through DMs, says Minister; 35 of 42 bodies brought to surface",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797790315000,
-      "img": "https://th-i.thgim.com/public/incoming/hg2009/article71838175.ece/alternates/LANDSCAPE_1200/20261220237L.jpg",
-      "cat": "local",
-      "bullets": [
-        "The death toll stands at 42 in the underground mine explosion in Asansol area in Paschim Bardhaman."
-      ],
-      "summary": "West Bengal mine explosion LIVE : Read The Hindu for updates on search and rescue operation in Chinakuri mines, with Indian Army being the latest to join the operation. The death toll stands at 42 in the underground mine explosion in Asansol area in Paschim Bardhaman.",
-      "fullText": "West Bengal mine explosion LIVE : Read The Hindu for updates on search and rescue operation in Chinakuri mines, with Indian Army being the latest to join the operation. The death toll stands at 42 in the underground mine explosion in Asansol area in Paschim Bardhaman."
-    },
-    {
-      "id": "1hx1rp2",
-      "title": "Missing for 5 days, Keralam teen spotted 870 km away – at Rahul Gandhi&#8217;s Goa event",
-      "url": "https://indianexpress.com/article/cities/thiruvananthapuram/missing-keralam-teen-spotted-at-rahul-gandhi-goa-event-11014157/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797790222000,
-      "img": "https://images.indianexpress.com/2026/12/Rahul-Gandhi-1-1_20261220180934.jpg",
-      "cat": "top",
-      "bullets": [
-        "Police said a missing appeal by his parents had reached some people from the southern state in Goa who recognised him"
-      ],
-      "summary": "The 18-year-old had left Keralam after school hours on Monday. Police said a missing appeal by his parents had reached some people from the southern state in Goa who recognised him",
-      "fullText": "The 18-year-old had left Keralam after school hours on Monday. Police said a missing appeal by his parents had reached some people from the southern state in Goa who recognised him"
-    },
-    {
-      "id": "1a66fgc",
-      "title": "Three friends killed, two critically injured as speeding car crashes on Dwarka Expressway in Gurugram",
-      "url": "https://www.thehindu.com/news/cities/Delhi/three-friends-killed-two-critically-injured-as-speeding-car-crashes-on-dwarka-expressway-in-gurugram/article71838099.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797790211000,
-      "img": "https://th-i.thgim.com/public/incoming/687jur/article71838098.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-20%20at%205.58.37%20PM.jpeg",
-      "cat": "local",
-      "bullets": [],
-      "summary": "The five men, all residents of Delhi, were returning from a party and heading to Gurugram for parathas when the car rammed into a roadside grill near Elan Miracle Mall; police have collected the driver’s samples to ascertain whether he was under the influence of alcohol",
-      "fullText": "The five men, all residents of Delhi, were returning from a party and heading to Gurugram for parathas when the car rammed into a roadside grill near Elan Miracle Mall; police have collected the driver’s samples to ascertain whether he was under the influence of alcohol"
-    },
-    {
-      "id": "10l34hw",
-      "title": "'Honest Engine' vs 'Tiger Zinda Hai': How Punjab Poll Battle Is Heating Up",
-      "url": "https://www.ndtv.com/india-news/honest-engine-vs-tiger-zinda-hai-how-punjab-poll-battle-is-heating-up-12491614#publisher=newsstand",
-      "src": "NDTV",
-      "dom": "ndtv.com",
-      "ts": 1797789929000,
-      "img": "https://c.ndtvimg.com/2026-12/80o1m6oe5_bhagwant-mann_625x300_18_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "cat": "top",
-      "bullets": [],
-      "summary": "Chief Minister Bhagwant Mann projected himself as the face of honesty and clean governance, describing the AAP government's leadership as an \"honest engine\".",
-      "fullText": "Chief Minister Bhagwant Mann projected himself as the face of honesty and clean governance, describing the AAP government's leadership as an \"honest engine\"."
-    },
-    {
-      "id": "1v2os10",
-      "title": "Mukesh Gowda wins Bigg Boss Telugu Season 10, Thrigun is runner-up",
-      "url": "https://indianexpress.com/article/entertainment/telugu/mukesh-gowda-wins-bigg-boss-telugu-season-10-thrigun-is-runner-up-11014141/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797789751000,
-      "img": "https://images.indianexpress.com/2026/12/mukesh-wins-bigg-boss-telugu-10.jpeg",
-      "cat": "top",
-      "bullets": [
-        "He takes home the trophy and a cash prize of Rs 40 lakh."
-      ],
-      "summary": "Mukesh Gowda has lifted the Bigg Boss Telugu Season 10 trophy, beating Thrigun in the final showdown. He takes home the trophy and a cash prize of Rs 40 lakh.",
-      "fullText": "Mukesh Gowda has lifted the Bigg Boss Telugu Season 10 trophy, beating Thrigun in the final showdown. He takes home the trophy and a cash prize of Rs 40 lakh."
-    },
-    {
-      "id": "11ddrhs",
-      "title": "Ramanathapuram police seize 18 kg of suspected synthetic narcotics, arrest 3 after joint coastal operation",
-      "url": "https://www.thehindu.com/news/cities/Madurai/ramanathapuram-police-seize-18-kg-of-suspected-synthetic-narcotics-arrest-3-after-joint-coastal-operation/article71838563.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797789713000,
-      "img": "https://th-i.thgim.com/public/incoming/w5yi70/article71838780.ece/alternates/LANDSCAPE_1200/synthetic.jpg",
-      "cat": "local",
-      "bullets": [],
-      "summary": "Senior police officials say the drugs may be valued between ₹4 crore to ₹9 crore",
-      "fullText": "Senior police officials say the drugs may be valued between ₹4 crore to ₹9 crore"
-    },
-    {
-      "id": "1wa63yt",
-      "title": "Margazhi Music Season 2026: Your annual guide to Sabha canteens in Chennai",
-      "url": "https://www.thehindu.com/food/dining/margazhi-music-season-2026-your-annual-guide-to-sabha-canteens-in-chennai/article71816944.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797788892000,
-      "img": "https://th-i.thgim.com/public/incoming/wddapi/article71817774.ece/alternates/LANDSCAPE_1200/UMS_5457.JPG",
-      "cat": "local",
-      "bullets": [
-        "Here is our annual guide on where to eat and what to order"
-      ],
-      "summary": "Mid-kutcheri cravings? We have got you covered! From wedding-style banana-leaf feasts and 30 varieties of dosa to elaneer payasam, orange rasam and traditional halwas, Chennai’s sabha canteens are serving up an elaborate spread this Margazhi. Here is our annual guide on where to eat and what to order",
-      "fullText": "Mid-kutcheri cravings? We have got you covered! From wedding-style banana-leaf feasts and 30 varieties of dosa to elaneer payasam, orange rasam and traditional halwas, Chennai’s sabha canteens are serving up an elaborate spread this Margazhi. Here is our annual guide on where to eat and what to order"
-    },
-    {
-      "id": "2agyfo",
-      "title": "Vandalur Zoo invites applications for Zoo Ambassador programme",
-      "url": "https://www.thehindu.com/news/cities/chennai/vandalur-zoo-invites-applications-for-zoo-ambassador-programme/article71838636.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797788751000,
-      "img": "https://www.thehindu.com/theme/images/og-image.png",
-      "cat": "local",
-      "bullets": [],
-      "summary": "Register your child for Vandalur Zoo’s Zoo Ambassador Winter Camp (Dec 30-31) and become an Ambassador with certificate, badge, and 10 free visits.",
-      "fullText": "Register your child for Vandalur Zoo’s Zoo Ambassador Winter Camp (Dec 30-31) and become an Ambassador with certificate, badge, and 10 free visits."
-    },
-    {
-      "id": "unac4i",
-      "title": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebrations",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/fort-catholic-girls-school-holds-jubilee-marathon-as-part-of-175th-year-celebrations/article71837813.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797788548000,
-      "img": "https://th-i.thgim.com/public/incoming/n98xkn/article71839116.ece/alternates/LANDSCAPE_1200/VSP21_SCHOOL%201.JPG",
-      "cat": "local",
-      "bullets": [
-        "They say its alumnae has gone on to excel in diverse professions across the world"
-      ],
-      "summary": "According to the organisers, the school remains committed to empowering young women through education, discipline, values and confidence. They say its alumnae has gone on to excel in diverse professions across the world",
-      "fullText": "According to the organisers, the school remains committed to empowering young women through education, discipline, values and confidence. They say its alumnae has gone on to excel in diverse professions across the world"
-    },
-    {
-      "id": "11yuq7x",
-      "title": "The Return: The Medical Doctors Rebuilding Healthcare in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2tYemI1bVU1RWhaMGZpNkExcVIwemN0ZDI0bkhUU0tXeGZUdVUwMmwtUUptZDJhbEdRdEhWQVhrMWwyRG9Lb3oxYm9HMXp6Q3RCTXJYUGtvQndyenJrdDJwdmdqRjZJTUZVZmMwUXRxN2FST1ZwR1pEV1lPZm9UZlBPdHNDUjBTRm9nNHhZbXBKdEQtM1IyUWdiQ3pkQWFpUG1GYmtHTm9vcG9MUzJ1X19yeW4?oc=5",
-      "src": "Medium",
-      "dom": "news.google.com",
-      "ts": 1797787852000,
-      "img": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "health",
-      "bullets": [],
-      "summary": "Breaking health coverage reported by Medium. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
       "id": "1vyb77l",
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -1012,19 +1296,6 @@
       "bullets": [],
       "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
       "fullText": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
-    },
-    {
-      "id": "ptkmoq",
-      "title": "Telangana girl Joshitha sets her sights high after Khelo India gold",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-girl-joshitha-sets-her-sights-high-after-khelo-india-gold/article71838960.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797787514000,
-      "img": "https://th-i.thgim.com/public/incoming/kfdzur/article71839085.ece/alternates/LANDSCAPE_1200/Joshitha%20Veeravalli.jpg",
-      "cat": "local",
-      "bullets": [],
-      "summary": "V. Joshitha has won gold in the Girls’ Individual Compound event and silver in the Compound Mixed Team event at the Khelo India Youth Games (KIYG)-2026 archery competitions in Khammam.",
-      "fullText": "V. Joshitha has won gold in the Girls’ Individual Compound event and silver in the Compound Mixed Team event at the Khelo India Youth Games (KIYG)-2026 archery competitions in Khammam."
     },
     {
       "id": "1umythm",
@@ -1040,17 +1311,17 @@
       "fullText": "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said"
     },
     {
-      "id": "12liadi",
-      "title": "Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic",
-      "url": "https://www.thehindu.com/sci-tech/health/economic-crisis-rather-than-social-media-use-influenced-adolescents-eating-habits-in-developing-countries-during-the-pandemic/article71839014.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797786927000,
-      "img": "https://th-i.thgim.com/public/incoming/1r90oc/article71839038.ece/alternates/LANDSCAPE_1200/World-Bank-consGESGG0JK3.3.jpg.jpg",
-      "cat": "health",
+      "id": "nhe7bq",
+      "title": "EXCLUSIVE: Parts of South Sudan could face famine as early as this month, sources say",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5",
+      "src": "Reuters",
+      "dom": "news.google.com",
+      "ts": 1797786740000,
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=720&h=1280&q=70",
+      "cat": "business",
       "bullets": [],
-      "summary": "An eating disorder involves changes in eating patterns that harm a person’s physical, mental or social health and well-being",
-      "fullText": "An eating disorder involves changes in eating patterns that harm a person’s physical, mental or social health and well-being"
+      "summary": "Breaking business coverage reported by Reuters. Tap Read for the full story.",
+      "fullText": ""
     },
     {
       "id": "13coegc",
@@ -1066,17 +1337,17 @@
       "fullText": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
     },
     {
-      "id": "8e61mu",
-      "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2t6YkhacmVqNTNUYmRaOWNseE9YZkwxRTJOdm1LMkE5cXc5bVN2TmpsdHJzLWRvQmJ4MHZVYlVYRXpMUHhQQVUxQWdwV21rcHhLejlTRGNuVGtyeEhITjM2SG85UmpDLWQ2UzJ5WjdrVUxTbU5QSElQRXE2N1UzOG1ocTZCejl5NHI1Qg?oc=5",
-      "src": "Medical Xpress",
-      "dom": "news.google.com",
-      "ts": 1797786002000,
-      "img": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "health",
+      "id": "1u1hmzc",
+      "title": "‘I came for the title and won’: Nikhat Zareen makes triumphant leap from 51kg",
+      "url": "https://indianexpress.com/article/sports/nikhat-zareen-triumphant-leap-51-kg-national-title-11014118/",
+      "src": "The Indian Express",
+      "dom": "indianexpress.com",
+      "ts": 1797785609000,
+      "img": "https://images.indianexpress.com/2026/12/Nikhat-Win.jpg",
+      "cat": "sports",
       "bullets": [],
-      "summary": "Breaking health coverage reported by Medical Xpress. Tap Read for the full story.",
-      "fullText": ""
+      "summary": "The two-time world champ has moved up to 54kg, and beat friend Preeti Pawar in the Nationals final to seal a World Championships spot",
+      "fullText": "The two-time world champ has moved up to 54kg, and beat friend Preeti Pawar in the Nationals final to seal a World Championships spot"
     },
     {
       "id": "1t2vgxx",
@@ -1090,19 +1361,6 @@
       "bullets": [],
       "summary": "The top three of Rohit, Gill and Kohli were on song in the three-match series against the Islanders",
       "fullText": "The top three of Rohit, Gill and Kohli were on song in the three-match series against the Islanders"
-    },
-    {
-      "id": "dk8cu1",
-      "title": "Flossie Wong-Staal: Pioneering HIV/AIDS researcher forgotten in public life",
-      "url": "https://www.thehindu.com/sci-tech/health/flossie-wong-staal-pioneering-hivaids-researcher-forgotten-in-public-life/article71837676.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797785071000,
-      "img": "https://th-i.thgim.com/public/sci-tech/health/5xzzip/article71837675.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-19%20at%2022.44.26.jpeg",
-      "cat": "health",
-      "bullets": [],
-      "summary": "Flossie Wong-Staal was the first scientist to molecularly clone HIV and map its genes, providing the foundational blueprint needed to prove the virus caused AIDS, develop blood tests, and design modern antiretroviral treatments",
-      "fullText": "Flossie Wong-Staal was the first scientist to molecularly clone HIV and map its genes, providing the foundational blueprint needed to prove the virus caused AIDS, develop blood tests, and design modern antiretroviral treatments"
     },
     {
       "id": "1iymmau",
@@ -1183,110 +1441,6 @@
       "fullText": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister"
     },
     {
-      "id": "vttym4",
-      "title": "&#8216;Quite a timid showing by us&#8217;: Bavuma after South Africa&#8217;s loss to England",
-      "url": "https://indianexpress.com/article/sports/cricket/temba-bavuma-timid-showing-south-africa-loss-england-1st-test-11014066/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797780242000,
-      "img": "https://images.indianexpress.com/2026/12/Bavuma-13.jpg",
-      "cat": "sports",
-      "bullets": [],
-      "summary": "England recorded a resounding victory over the reigning world champions inside four days of the first cricket test at Wanderers to go 1-0 up in the three-match series.",
-      "fullText": "England recorded a resounding victory over the reigning world champions inside four days of the first cricket test at Wanderers to go 1-0 up in the three-match series."
-    },
-    {
-      "id": "1ho7goa",
-      "title": "Bengal drops Mamata Banerjee’s Singur agitation from Class 8 syllabus, Darivit students’ protest is in",
-      "url": "https://indianexpress.com/article/cities/kolkata/west-bengal-bjp-govt-drops-mamata-banerjee-singur-agitation-from-class-8-history-adds-darivit-protest-barun-biswas-murder-11014064/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797780024000,
-      "img": "https://images.indianexpress.com/2026/11/Bengal-new-textbook-names.jpg",
-      "cat": "local",
-      "bullets": [],
-      "summary": "CM Suvendu Adhikari-led Bengal govt has amended TMC-era Class-8 history textbook, removing chapters on Mamata Banerjee-led Singur land movement, and instead adding chapters on the 2018 Darivit students’ protest and the 2012 murder of activist-teacher Barun Biswas.",
-      "fullText": "CM Suvendu Adhikari-led Bengal govt has amended TMC-era Class-8 history textbook, removing chapters on Mamata Banerjee-led Singur land movement, and instead adding chapters on the 2018 Darivit students’ protest and the 2012 murder of activist-teacher Barun Biswas."
-    },
-    {
-      "id": "1llks1y",
-      "title": "In T20s, the key is to move on after an expensive over: Navdeep Saini",
-      "url": "https://www.thehindu.com/sport/in-t20s-the-key-is-to-move-on-after-an-expensive-over-navdeep-saini/article71838256.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797779621000,
-      "img": "https://th-i.thgim.com/public/incoming/a0257k/article71838730.ece/alternates/LANDSCAPE_1200/IMG_TH27_NAVDIP_2_1_69BDI0CL.jpg",
-      "cat": "sports",
-      "bullets": [],
-      "summary": "Breaking sports coverage reported by The Hindu. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "1ekfgw9",
-      "title": "Delhi Tourism Board led by CM to bring government agencies, private players together",
-      "url": "https://indianexpress.com/article/cities/delhi/delhi-tourism-board-rekha-gupta-cabinet-approval-11014049/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797778540000,
-      "img": "https://images.indianexpress.com/2026/12/Delhi-CM.jpg",
-      "cat": "local",
-      "bullets": [],
-      "summary": "Announcing the decision, the Chief Minister said that Delhi has considerable tourism potential owing to its historical heritage, cultural legacy, spiritual destinations, cuisine, entertainment and business events.",
-      "fullText": "Announcing the decision, the Chief Minister said that Delhi has considerable tourism potential owing to its historical heritage, cultural legacy, spiritual destinations, cuisine, entertainment and business events."
-    },
-    {
-      "id": "p6xt5j",
-      "title": "Travel by train, ‘shop’ in bags: Meet vendors who sell cricket merchandise outside stadiums",
-      "url": "https://indianexpress.com/article/cities/ahmedabad/inside-lives-cricket-jersey-vendors-narendra-modi-stadium-sales-police-raids-11014029/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797776552000,
-      "img": "https://images.indianexpress.com/2026/12/cricket-merch.png",
-      "cat": "local",
-      "bullets": [],
-      "summary": "They travel stadiums across the country when important cricket matches take place there be Eden Gardens in Kolkata, M A Chidambaram Stadium in Chennai or Wankhede Stadium in Mumbai to make a living",
-      "fullText": "They travel stadiums across the country when important cricket matches take place there be Eden Gardens in Kolkata, M A Chidambaram Stadium in Chennai or Wankhede Stadium in Mumbai to make a living"
-    },
-    {
-      "id": "3s7bmg",
-      "title": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/doctors-discuss-symptoms-diagnosis-and-management-of-thyroid-disorders/article71837772.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797775641000,
-      "img": "https://th-i.thgim.com/public/incoming/gxrmg2/article71837774.ece/alternates/LANDSCAPE_1200/IMG_BL2303_Pulse_Invite_2_1_4TFO8P7N.jpg",
-      "cat": "health",
-      "bullets": [],
-      "summary": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment",
-      "fullText": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment"
-    },
-    {
-      "id": "tfmh4a",
-      "title": "Can you trust AI for medical advice? 10 rules to use artificial intelligence safely for your health",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSHVVMFBkR21oSFFIODhQZkFRdVlvUWxKbkZ4X1RnS0ZDLUZSZWxXMkZfeG95bmFFN2lMcGdEMDVJdUZURlVVU0xkOFFDUnV5YkZjOEZxb3IwRGNTVUVWMnlnRExsNWpkYWRoZF9pUE04ejgxdThIb0FDbEFkT3JJdjNWYW5XUFp4Z3dzSTYtQVlKX0RmajUxMXN4WTZMR28xN1pkTEd0NVlrUXM2NXQ5Y1F3M3JPMWdsZUdpTGtoTjZqUWRRakxGTUloSktoSnp6RkJKQ1BOZGxKaVA2S2w5Qmp5c9IB6AFBVV95cUxQTDB6bjEwMmFTTzMyWHBVLUxaWjhvYjJRbzFFOTVjcUI1cTNaRWZMYjlScG94bHBFTWFSSFMtd1h6dmtrbWhxRXJRVHlyVmZKSHo1djRObXE0Tmt1aEVqa003T2hOc3MyOHdnTkxjUVFnN2J1Yk5NTzYzc0xaT2UwRjlVZmRrRERsRXJER0ZRSElTU0dJZ2RVaHF6MTRWZXNLelQ3bHpXWllBbkpHTnB6eHZuWmJYbjdhR3pWejJDby1JdkJhYXRFdldkeUdHdVJzQjY1U3BJZjdCZDVmQlZhMHotTjVIY3E4?oc=5",
-      "src": "The Week",
-      "dom": "news.google.com",
-      "ts": 1797772036000,
-      "img": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "health",
-      "bullets": [],
-      "summary": "Breaking health coverage reported by The Week. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "5th7n9",
-      "title": "Vance calls out hecklers at key conservative event",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-      "src": "Reuters",
-      "dom": "news.google.com",
-      "ts": 1797769776000,
-      "img": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "tech",
-      "bullets": [],
-      "summary": "Breaking tech coverage reported by Reuters. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
       "id": "7mj3vq",
       "title": "SpaceX aims again for double catch on Starship rocket launch",
       "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
@@ -1298,19 +1452,6 @@
       "bullets": [],
       "summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
       "fullText": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas"
-    },
-    {
-      "id": "f5iimh",
-      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
-      "src": "Reuters",
-      "dom": "news.google.com",
-      "ts": 1797766794000,
-      "img": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "business",
-      "bullets": [],
-      "summary": "Breaking business coverage reported by Reuters. Tap Read for the full story.",
-      "fullText": ""
     },
     {
       "id": "13doiv1",
@@ -1339,6 +1480,19 @@
       ],
       "summary": "Oppo’s Find X10 Pro Max is an impressive piece of engineering. The camera-centric phone has a classic camera vibe, with hardware changes that are essentially invisible to the user.",
       "fullText": "Oppo’s Find X10 Pro Max is an impressive piece of engineering. The camera-centric phone has a classic camera vibe, with hardware changes that are essentially invisible to the user."
+    },
+    {
+      "id": "ufw3lq",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "src": "BBC News",
+      "dom": "bbc.co.uk",
+      "ts": 1797759428000,
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+      "cat": "business",
+      "bullets": [],
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "fullText": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
     },
     {
       "id": "11va447",
@@ -1383,37 +1537,6 @@
       "fullText": "From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way"
     },
     {
-      "id": "2oww8k",
-      "title": "What is the ‘mother of all deals’ with the European Union? | Explained",
-      "url": "https://www.thehindu.com/business/Industry/what-is-the-mother-of-all-deals-with-the-european-union-explained/article71831649.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797758092000,
-      "img": "https://th-i.thgim.com/public/news/ghcmzc/article71831997.ece/alternates/LANDSCAPE_1200/iStock-1297484042.jpg",
-      "cat": "business",
-      "bullets": [
-        "What makes it so significant?"
-      ],
-      "summary": "The government describes the India-EU Free Trade Agreement as the widest and deepest trade deal it has signed so far. What makes it so significant?",
-      "fullText": "The government describes the India-EU Free Trade Agreement as the widest and deepest trade deal it has signed so far. What makes it so significant?"
-    },
-    {
-      "id": "1n940zo",
-      "title": "Indian Oil shares down 12% in a year: Check dividend yield and payout history ahead of December 23 board meeting to consider interim dividend",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-oil-shares-down-12-in-a-year-check-dividend-yield-and-payout-history-ahead-of-december-23-board-meeting-to-consider-interim-dividend/articleshow/136892716.cms",
-      "src": "Economic Times",
-      "dom": "economictimes.indiatimes.com",
-      "ts": 1797757356000,
-      "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-86805,resizemode-75,msid-136892716/markets/stocks/news/indian-oil-shares-down-12-in-a-year-check-dividend-yield-and-payout-history-ahead-of-december-23-board-meeting-to-consider-interim-dividend.jpg",
-      "cat": "business",
-      "bullets": [
-        "The record date has not yet been announced.",
-        "The PSU has paid dividends five times since July 2024, with its most recent payout being Rs 1.25 per share in August 2026."
-      ],
-      "summary": "Indian Oil Corporation’s board will meet on December 23 to consider an interim dividend for FY27, which would be its first payout for the current financial year if approved. The record date has not yet been announced. The PSU has paid dividends five times since July 2024, with its most recent payout being Rs 1.25 per share in August 2026.",
-      "fullText": "Indian Oil Corporation’s board will meet on December 23 to consider an interim dividend for FY27, which would be its first payout for the current financial year if approved. The record date has not yet been announced. The PSU has paid dividends five times since July 2024, with its most recent payout being Rs 1.25 per share in August 2026."
-    },
-    {
       "id": "1isblid",
       "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
       "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/",
@@ -1427,95 +1550,6 @@
       "fullText": "Rattle’s debut comes amid a broader shift in AI-assisted software development, from simply generating and reviewing code to taking on a greater role in shipping code."
     },
     {
-      "id": "16gf6wl",
-      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal",
-      "url": "https://indianexpress.com/article/technology/tech-news-technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-11013463/",
-      "src": "The Indian Express",
-      "dom": "indianexpress.com",
-      "ts": 1797742962000,
-      "img": "https://images.indianexpress.com/2026/11/Photo-2026-11-25T075126.904.jpg",
-      "cat": "tech",
-      "bullets": [],
-      "summary": "Memory is a separate bottleneck that could be a hurdle for Huawei's 2027 target.",
-      "fullText": "Memory is a separate bottleneck that could be a hurdle for Huawei's 2027 target."
-    },
-    {
-      "id": "p8kbzl",
-      "title": "Dividends, stock split & bonus issue: GAIL among 3 stocks turning ex-record date this Christmas week. Do you own any?",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dividends-stock-split-bonus-issue-gail-among-3-stocks-turning-ex-record-date-this-christmas-week-do-you-own-any/articleshow/136889652.cms",
-      "src": "Economic Times",
-      "dom": "economictimes.indiatimes.com",
-      "ts": 1797742248000,
-      "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-40512,resizemode-75,msid-136889652/markets/stocks/news/dividends-stock-split-bonus-issue-gail-among-3-stocks-turning-ex-record-date-this-christmas-week-do-you-own-any.jpg",
-      "cat": "business",
-      "bullets": [
-        "Investors must hold the shares in their demat accounts by the respective record dates to qualify for these corporate benefits.",
-        "The list is tentative, with more companies potentially announcing corporate actions during the week."
-      ],
-      "summary": "Around three companies have scheduled record dates for bonus issues, stock splits and dividends during the holiday-shortened week of December 21–25. Investors must hold the shares in their demat accounts by the respective record dates to qualify for these corporate benefits. The list is tentative, with more companies potentially announcing corporate actions during the week.",
-      "fullText": "Around three companies have scheduled record dates for bonus issues, stock splits and dividends during the holiday-shortened week of December 21–25. Investors must hold the shares in their demat accounts by the respective record dates to qualify for these corporate benefits. The list is tentative, with more companies potentially announcing corporate actions during the week."
-    },
-    {
-      "id": "8l5s4w",
-      "title": "Wealth Erosion! 5 penny stocks plunge up to 66% in last 1-yr. Do you own any?",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/5-penny-stocks-plunge-up-to-66-in-the-last-1-year/slideshow/136889633.cms",
-      "src": "Economic Times",
-      "dom": "economictimes.indiatimes.com",
-      "ts": 1797741938000,
-      "img": "https://img.etimg.com/thumb/msid-136889633,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
-      "cat": "business",
-      "bullets": [
-        "These stocks were identified through a screen of companies with a market capitalisation of less than Rs 1,000 crore, a share price below Rs 20 and a minimum…",
-        "The screen captures low-priced, relatively liquid penny stocks that have witnessed significant price declines during the period.",
-        "(Data Source: ACE Equity)."
-      ],
-      "summary": "Over the past one year, 5 penny stocks from the BSE Smallcap index have corrected sharply, falling between 18% and 66%. These stocks were identified through a screen of companies with a market capitalisation of less than Rs 1,000 crore, a share price below Rs 20 and a minimum recent trading volume of 5 lakh shares. The screen captures low-priced,…",
-      "fullText": "Over the past one year, 5 penny stocks from the BSE Smallcap index have corrected sharply, falling between 18% and 66%. These stocks were identified through a screen of companies with a market capitalisation of less than Rs 1,000 crore, a share price below Rs 20 and a minimum recent trading volume of 5 lakh shares. The screen captures low-priced, relatively liquid penny stocks that have witnessed significant price declines during the period. (Data Source: ACE Equity). Flashing Red"
-    },
-    {
-      "id": "1h9aiy4",
-      "title": "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/will-nifty-bulls-deliver-a-santa-claus-rally-5-factors-to-decide-d-streets-fate-this-week/articleshow/136889273.cms",
-      "src": "Economic Times",
-      "dom": "economictimes.indiatimes.com",
-      "ts": 1797740080000,
-      "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-210986,resizemode-75,msid-136889273/markets/stocks/news/will-nifty-bulls-deliver-a-santa-claus-rally-5-factors-to-decide-d-streets-fate-this-week.jpg",
-      "cat": "business",
-      "bullets": [],
-      "summary": "Indian equities head into a holiday-shortened week on a cautious note, with the Nifty 50 down about 0.75% and the Sensex about 1.12% last week and the Nifty still short of 26,000.",
-      "fullText": "Indian equities head into a holiday-shortened week on a cautious note, with the Nifty 50 down about 0.75% and the Sensex about 1.12% last week and the Nifty still short of 26,000."
-    },
-    {
-      "id": "1meht3t",
-      "title": "MF NFOs: Two new funds will open for subscription this week. Check details",
-      "url": "https://economictimes.indiatimes.com/mf/analysis/mutual-fund-nfos-2-new-funds-will-open-for-subscription-this-week-check-dates-and-key-details/slideshow/136889259.cms",
-      "src": "Economic Times",
-      "dom": "economictimes.indiatimes.com",
-      "ts": 1797739712000,
-      "img": "https://img.etimg.com/thumb/msid-136889259,width-1200,height-900,overlay-etwealthmutualfunds/slideshow.jpg",
-      "cat": "business",
-      "bullets": [
-        "Fund houses launch new funds to complete their bouquet of offerings.",
-        "Here is a detailed breakdown of new options to be available, according to the data on ACE MF.",
-        "New funds to open for subscription"
-      ],
-      "summary": "Two new funds will open for subscription this week. Fund houses launch new funds to complete their bouquet of offerings. Here is a detailed breakdown of new options to be available, according to the data on ACE MF. New funds to open for subscription",
-      "fullText": "Two new funds will open for subscription this week. Fund houses launch new funds to complete their bouquet of offerings. Here is a detailed breakdown of new options to be available, according to the data on ACE MF. New funds to open for subscription"
-    },
-    {
-      "id": "1uu1rx",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "src": "BBC News",
-      "dom": "bbc.co.uk",
-      "ts": 1797727233000,
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-      "cat": "business",
-      "bullets": [],
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "fullText": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
-    },
-    {
       "id": "1tscmkp",
       "title": "Discovering birdsong's secret language during my painful year",
       "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
@@ -1527,45 +1561,6 @@
       "bullets": [],
       "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
       "fullText": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort."
-    },
-    {
-      "id": "11748fb",
-      "title": "UK's Prince William takes his Earthshot Prize to Australia in 2027",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGxUYjNMZVhZMElFWXdMQU1NME9sTS1GSXNZUzNCMXVMNEF4QXJwQWN2dmRhUk0xQXQzVUxYeWphdldhVnc5MmhJWWJBN3lQS2g5blFZeGkxVVZtNW5pbnNYT0xrZkUtSE40TkhLSGRmRnBJM3loaldqc3pQSV8xRVQxWjZPYkRkd0RsZ0M1d2NKeFpvVUs2QmtvMXhlM2lTTjMxTXBPZm5LdDdSdTR2Q0txcG80cGM?oc=5",
-      "src": "Reuters",
-      "dom": "news.google.com",
-      "ts": 1797721438000,
-      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "business",
-      "bullets": [],
-      "summary": "Breaking business coverage reported by Reuters. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "r3upyn",
-      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
-      "src": "Reuters",
-      "dom": "news.google.com",
-      "ts": 1797720167000,
-      "img": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "business",
-      "bullets": [],
-      "summary": "Breaking business coverage reported by Reuters. Tap Read for the full story.",
-      "fullText": ""
-    },
-    {
-      "id": "uixb92",
-      "title": "Mexican waterways choked with waste from booming tequila industry",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
-      "src": "Reuters",
-      "dom": "news.google.com",
-      "ts": 1797709346000,
-      "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=720&h=1280&q=70",
-      "cat": "business",
-      "bullets": [],
-      "summary": "Breaking business coverage reported by Reuters. Tap Read for the full story.",
-      "fullText": ""
     },
     {
       "id": "1g11m34",
@@ -1594,6 +1589,36 @@
       "fullText": "Researchers at the University of Glasgow investigated the long-term impact of taking preventive statin treatment, comparing data from both arms of the original study: those originally given statin treatment and those given a placebo for five years"
     },
     {
+      "id": "179pdks",
+      "title": "AI spots flaws peer-reviewers miss, yet only humans can size up studies",
+      "url": "https://www.thehindu.com/sci-tech/science/ai-spots-flaws-peer-reviewers-miss-yet-only-humans-can-size-up-studies/article71834992.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797681094000,
+      "img": "https://th-i.thgim.com/public/sci-tech/science/x69gkb/article71834978.ece/alternates/LANDSCAPE_1200/trust-tru-katsande-6q5QG8iIgRo-unsplash.jpg",
+      "cat": "science",
+      "bullets": [
+        "Reviewing even minor shortcomings can consume much of that time; by taking over some routine checks, AI can help human reviewers devote more time to assessing the scientific…"
+      ],
+      "summary": "Scientists generally review papers alongside their own research and other professional duties, and usually without pay. Reviewing even minor shortcomings can consume much of that time; by taking over some routine checks, AI can help human reviewers devote more time to assessing the scientific merit and clinical relevance of research",
+      "fullText": "Scientists generally review papers alongside their own research and other professional duties, and usually without pay. Reviewing even minor shortcomings can consume much of that time; by taking over some routine checks, AI can help human reviewers devote more time to assessing the scientific merit and clinical relevance of research"
+    },
+    {
+      "id": "1wr80kn",
+      "title": "A new form of radioactive decay may be hiding in decades-old lab data",
+      "url": "https://www.thehindu.com/sci-tech/science/a-new-form-of-radioactive-decay-may-be-hiding-in-decades-old-lab-data/article71834911.ece",
+      "src": "The Hindu",
+      "dom": "thehindu.com",
+      "ts": 1797679691000,
+      "img": "https://th-i.thgim.com/public/sci-tech/science/gb3sxz/article71834920.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-19%20at%204.53.07%E2%80%AFPM.png",
+      "cat": "science",
+      "bullets": [
+        "Understanding such nuclei is important to explaining how different chemical elements are produced in the universe"
+      ],
+      "summary": "If experiments confirm the idea, scientists will have a new way to investigate the internal structure of atomic nuclei. Understanding such nuclei is important to explaining how different chemical elements are produced in the universe",
+      "fullText": "If experiments confirm the idea, scientists will have a new way to investigate the internal structure of atomic nuclei. Understanding such nuclei is important to explaining how different chemical elements are produced in the universe"
+    },
+    {
       "id": "1e77nvk",
       "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
       "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
@@ -1605,19 +1630,6 @@
       "bullets": [],
       "summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
       "fullText": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics."
-    },
-    {
-      "id": "1expusv",
-      "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
-      "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
-      "src": "The Hindu",
-      "dom": "thehindu.com",
-      "ts": 1797642835000,
-      "img": "https://th-i.thgim.com/public/incoming/dt8xch/article71832586.ece/alternates/LANDSCAPE_1200/AFP_D8NT663.jpg",
-      "cat": "science",
-      "bullets": [],
-      "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy",
-      "fullText": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy"
     }
   ]
 }
